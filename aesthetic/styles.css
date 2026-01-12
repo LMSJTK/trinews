@@ -1,0 +1,227 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    background: #000; /* Set background to black */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*overflow: hidden;*/
+}
+
+#app {
+    text-align: center;
+    max-width: 100%;
+    z-index: 2; /* Ensures the image and controls are above the overlay */
+}
+
+#image-display {
+    border: 4px solid #fff; /* Optional: adds a white border around the image */
+    max-width: 90%; /* Limits the image width to prevent it from being too large */
+    max-height: 80vh; /* Limits the image height to fit within the viewport */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7); /* Gives the image a soft shadow */
+    margin-bottom: 20px; /* Space between the image and controls */
+    position: relative;
+    z-index: 2;
+    min-width: 1200px;
+    min-height: 800px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.7); /* Dark overlay background */
+    z-index: 1; /* Ensures the overlay sits below the image and controls */
+}
+
+audio, #like-button, #dislike-button {
+    display: block;
+    margin: auto;
+    color: #fff;
+    background-color: transparent; /* Transparent background for the controls */
+    border: none;
+    outline: none;
+    z-index: 2;
+}
+
+button {
+    cursor: pointer;
+    font-size: 1.5em; /* Bigger buttons */
+}
+
+button i {
+    color: #fff; /* White color for icons */
+}
+.custom-controls {
+    position: relative;
+    width: 100%;
+}
+
+.CodeMirror-vscrollbar {
+    width: 0px;
+    height: 0px;
+}
+.CodeMirror-hscrollbar {
+    width: 0px;
+    height: 0px;
+}
+.hide-editor {
+	display: none;
+}
+
+#chat-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+}
+
+#chat-history {
+    height: 200px; /* Or as needed */
+    overflow-y: auto;
+}
+
+#chat-form {
+    display: flex;
+}
+
+#chat-input {
+    flex-grow: 1;
+    padding: 0.5em;
+}
+
+#chat-container button {
+    padding: 0.5em;
+}
+
+#play-pause-btn {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-size: 2em;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#playbar-container {
+    position: relative;
+    height: 5px; /* Height of the playbar */
+    background-color: rgba(255, 255, 255, 0.2); /* Translucent white for background playbar */
+    width: 100%; /* The width of the playbar container */
+    cursor: pointer;
+}
+
+#playbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: #fff; /* Solid white for the progress playbar */
+}
+#editor-container, #live-preview, #chat-container  {
+    display: none;
+}
+
+.editor-hidden {
+    width: 100% !important;
+}
+
+.CodeMirror {
+    height: 800px !important;
+}
+
+/* Animations */
+.slide-out-left {
+    animation: slideOutLeft 0.5s forwards; /* Defines the name and duration of the animation */
+}
+
+@keyframes slideOutLeft {
+    from {
+        transform: translateX(0); /* Start from the current position */
+        opacity: 1; /* Fully visible */
+    }
+    to {
+        transform: translateX(-100%); /* End moved entirely to the left */
+        opacity: 0; /* Fully transparent */
+    }
+}
+.slide-in-right {
+    animation: slideInRight 0.5s forwards;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%); /* Start off-screen to the right */
+        opacity: 0; /* Start fully transparent */
+    }
+    to {
+        transform: translateX(0); /* End at its natural position */
+        opacity: 1; /* Fully visible */
+    }
+}
+
+.brick-wall {
+    width: 50%; /* Adjust based on your layout */
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    position: fixed;
+}
+
+.brick {
+    position: absolute;
+    opacity: 0; /* Start invisible, animate to visible */
+    /* Define standard width and height for bricks */
+    width: 100px; /* Example brick width */
+    height: 100px; /* Example brick height */
+}
+
+.brick img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fall-in-place {
+    animation: fallInPlace 1.5s ease forwards;
+}
+
+@keyframes fallInPlace {
+    0% {
+        transform: translateY(-200px); /* Start from above */
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/*end animations */
+
+@media screen and (max-width: 1200px) {
+  #image-display {
+    min-width: 900px;
+    min-height: 600px;
+  }
+}
+@media screen and (max-width: 1000px) {
+  #image-display {
+    min-width: 700px;
+    min-height: 450px;
+  }
+}
+@media screen and (max-width: 800px) {
+  #image-display {
+    min-width: 500px;
+    min-height: 350px;
+  }
+}
+/* Responsive adjustments or additional styles here as needed */

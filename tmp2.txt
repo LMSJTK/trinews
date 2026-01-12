@@ -1,0 +1,2308 @@
+
+
+----------
+
+
+Title: What's The Weather In Kingsport Tennessee - windhundsofa.de 
+ Original URL: https://news.google.com/rss/articles/CBMiRmh0dHBzOi8vd2luZGh1bmRzb2ZhLmRlL3doYXQncy10aGUtd2VhdGhlci1pbi1raW5nc3BvcnQtdGVubmVzc2VlLmh0bWzSAQA?oc=5
+Final URL: https://windhundsofa.de/what's-the-weather-in-kingsport-tennessee.html
+
+-----
+Out:array(0) {
+}
+
+Ret:int(2)
+
+Adding title What's The Weather In Kingsport Tennessee - windhundsofa.de from link https://news.google.com/rss/articles/CBMiRmh0dHBzOi8vd2luZGh1bmRzb2ZhLmRlL3doYXQncy10aGUtd2VhdGhlci1pbi1raW5nc3BvcnQtdGVubmVzc2VlLmh0bWzSAQA?oc=5 (https://windhundsofa.de/what's-the-weather-in-kingsport-tennessee.html) at source windhundsofa.de.
+
+----------
+
+
+
+----------
+
+
+Title: Tri-Cities Weather | News, Weather, Sports, Breaking News - WCYB 
+ Original URL: https://news.google.com/rss/articles/CBMiGGh0dHBzOi8vd2N5Yi5jb20vd2VhdGhlctIBAA?oc=5
+Final URL: https://wcyb.com/weather
+
+-----
+Out:array(82) {
+  [0]=>
+  string(45) "Thu, 07 Dec 2023 19:31:28 GMT (1701977488735)"
+  [1]=>
+  string(40) "9890f0fd01927b7e4ea406a5605d4b397f9985b2"
+  [2]=>
+  string(40) "441c1ada281ba9033d861a88cd6132c96b6ce6fe"
+  [3]=>
+  string(59) "Fallback Presentation. Using deprecated PresentationRouter."
+  [4]=>
+  string(2) "49"
+  [5]=>
+  string(2) "58"
+  [6]=>
+  string(2) "66"
+  [7]=>
+  string(0) ""
+  [8]=>
+  string(0) ""
+  [9]=>
+  string(5) "Sunny"
+  [10]=>
+  string(2) "°"
+  [11]=>
+  string(3) "Low"
+  [12]=>
+  string(0) ""
+  [13]=>
+  string(15) "Change Location"
+  [14]=>
+  string(0) ""
+  [15]=>
+  string(8) "Thursday"
+  [16]=>
+  string(0) ""
+  [17]=>
+  string(0) ""
+  [18]=>
+  string(6) "Friday"
+  [19]=>
+  string(0) ""
+  [20]=>
+  string(0) ""
+  [21]=>
+  string(8) "Saturday"
+  [22]=>
+  string(0) ""
+  [23]=>
+  string(0) ""
+  [24]=>
+  string(6) "Sunday"
+  [25]=>
+  string(0) ""
+  [26]=>
+  string(0) ""
+  [27]=>
+  string(6) "Monday"
+  [28]=>
+  string(0) ""
+  [29]=>
+  string(0) ""
+  [30]=>
+  string(7) "Tuesday"
+  [31]=>
+  string(0) ""
+  [32]=>
+  string(0) ""
+  [33]=>
+  string(9) "Wednesday"
+  [34]=>
+  string(0) ""
+  [35]=>
+  string(0) ""
+  [36]=>
+  string(17) "Interactive Radar"
+  [37]=>
+  string(0) ""
+  [38]=>
+  string(18) "Latest Weathercast"
+  [39]=>
+  string(15) "Blountville, TN"
+  [40]=>
+  string(97) "This Afternoon: Mostly sunny. Not as cold. Breezy at times. Highs 48-54. Southwest wind 5-15 mph."
+  [41]=>
+  string(76) "Tonight: Clear to partly cloudy skies. Chilly. Lows 28-35. Light south wind."
+  [42]=>
+  string(83) "Friday: Partly cloudy and warmer. Pleasant. Highs 53-60. Southwest wind near 5 mph."
+  [43]=>
+  string(74) "Friday Night: Increasing clouds and not as chilly. Lows 38-44. Light wind."
+  [44]=>
+  string(104) "Saturday: Mostly cloudy and warm. A brief, passing shower is possible. Highs 57-65. South wind 5-10 mph."
+  [45]=>
+  string(30) "------------------------------"
+  [46]=>
+  string(110) "A clear to partly cloudy sky is  expected tonight with seasonable temperatures in the upper 20s to middle 30s."
+  [47]=>
+  string(112) "A warming trend is forecast through Saturday bringing temperatures  above normal Friday and especially Saturday."
+  [48]=>
+  string(190) "Partly cloudy Friday....increasing clouds on Saturday. A stray shower is possible during the day/evening Saturday, but the bulk of the rain holds off until around/after midnight into Sunday."
+  [49]=>
+  string(324) "We are tracking our next weather maker arriving Saturday night into Sunday with periods of rain (possibly heavy at times Sunday). We are expecting 1.0" to 1.75" of rain most areas (more NC mountains). Breezy conditions Sunday with falling temperatures during the afternoon (50s into the 40s with 30s by late Sunday evening)."
+  [50]=>
+  string(246) "As colder air rushes in Sunday evening, the rain could end as snow showers or flurries (especially mountains). There is increasing potential for accumulating snow Sunday evening/night (mainly across the higher elevations). Check back for updates."
+  [51]=>
+  string(134) "Temperatures are expected to drop into the 20s to near 30 Monday morning, so wet roads could become slick (especially higher terrain)."
+  [52]=>
+  string(83) "Drying out and cooler Monday and Monday night. Warming a bit Tuesday and Wednesday."
+  [53]=>
+  string(84) "The normal high for this time of year in the Tri-Cities is 51. The normal low is 30."
+  [54]=>
+  string(7) "Sunrise"
+  [55]=>
+  string(0) ""
+  [56]=>
+  string(0) ""
+  [57]=>
+  string(6) "Sunset"
+  [58]=>
+  string(7) "7:27 AM"
+  [59]=>
+  string(7) "5:13 PM"
+  [60]=>
+  string(26) "Today's Record Temperature"
+  [61]=>
+  string(4) "1951"
+  [62]=>
+  string(4) "1977"
+  [63]=>
+  string(0) ""
+  [64]=>
+  string(0) ""
+  [65]=>
+  string(0) ""
+  [66]=>
+  string(0) ""
+  [67]=>
+  string(0) ""
+  [68]=>
+  string(0) ""
+  [69]=>
+  string(0) ""
+  [70]=>
+  string(0) ""
+  [71]=>
+  string(0) ""
+  [72]=>
+  string(0) ""
+  [73]=>
+  string(0) ""
+  [74]=>
+  string(0) ""
+  [75]=>
+  string(0) ""
+  [76]=>
+  string(0) ""
+  [77]=>
+  string(0) ""
+  [78]=>
+  string(0) ""
+  [79]=>
+  string(13) "ACCESSIBILITY"
+  [80]=>
+  string(25) "Download Our Mobile Apps:"
+  [81]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Tri-Cities Weather | News, Weather, Sports, Breaking News - WCYB from link https://news.google.com/rss/articles/CBMiGGh0dHBzOi8vd2N5Yi5jb20vd2VhdGhlctIBAA?oc=5 (https://wcyb.com/weather) at source WCYB.
+
+----------
+
+
+
+----------
+
+
+Title: Corbin Burrell Obituary - Oak Hill Funeral & Cremation Services LLC - 2023 - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiTWh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9uYW1lL2NvcmJpbi1idXJyZWxsLW9iaXR1YXJ5P2lkPTUzNzc2MzY10gEA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/name/corbin-burrell-obituary?id=53776365
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Corbin Burrell Obituary - Oak Hill Funeral & Cremation Services LLC - 2023 - Legacy.com from link https://news.google.com/rss/articles/CBMiTWh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9uYW1lL2NvcmJpbi1idXJyZWxsLW9iaXR1YXJ5P2lkPTUzNzc2MzY10gEA?oc=5 (https://www.legacy.com/us/obituaries/name/corbin-burrell-obituary?id=53776365) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: Courtney Whitson Middle Tennessee | | timesnews.net - Kingsport Times News 
+ Original URL: https://news.google.com/rss/articles/CBMia2h0dHBzOi8vd3d3LnRpbWVzbmV3cy5uZXQvY291cnRuZXktd2hpdHNvbi1taWRkbGUtdGVubmVzc2VlL2ltYWdlX2Q5MTkwM2YyLTk0OGQtMTFlZS1iODY0LTNiY2FlYTNhNzA1Mi5odG1s0gEA?oc=5
+Final URL: https://www.timesnews.net/courtney-whitson-middle-tennessee/image_d91903f2-948d-11ee-b864-3bcaea3a7052.html
+
+-----
+Out:array(25) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(33) "Courtney Whitson Middle Tennessee"
+  [2]=>
+  string(29) "Michael Wyke/Associated Press"
+  [3]=>
+  string(8) "Facebook"
+  [4]=>
+  string(7) "Twitter"
+  [5]=>
+  string(8) "WhatsApp"
+  [6]=>
+  string(8) "LinkedIn"
+  [7]=>
+  string(3) "SMS"
+  [8]=>
+  string(5) "Email"
+  [9]=>
+  string(5) "Print"
+  [10]=>
+  string(17) "Copy article link"
+  [11]=>
+  string(4) "Save"
+  [12]=>
+  string(189) "Houston guard N'Yah Boyd (5) tries to steal the ball from Middle Tennessee forward Courtney Whitson, right, as the Kingsport native pivots to the basket during a game on Nov. 29 in Houston."
+  [13]=>
+  string(29) "Michael Wyke/Associated Press"
+  [14]=>
+  string(8) "Facebook"
+  [15]=>
+  string(7) "Twitter"
+  [16]=>
+  string(8) "WhatsApp"
+  [17]=>
+  string(8) "LinkedIn"
+  [18]=>
+  string(3) "SMS"
+  [19]=>
+  string(5) "Email"
+  [20]=>
+  string(5) "Print"
+  [21]=>
+  string(17) "Copy article link"
+  [22]=>
+  string(4) "Save"
+  [23]=>
+  string(0) ""
+  [24]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Courtney Whitson Middle Tennessee | | timesnews.net - Kingsport Times News from link https://news.google.com/rss/articles/CBMia2h0dHBzOi8vd3d3LnRpbWVzbmV3cy5uZXQvY291cnRuZXktd2hpdHNvbi1taWRkbGUtdGVubmVzc2VlL2ltYWdlX2Q5MTkwM2YyLTk0OGQtMTFlZS1iODY0LTNiY2FlYTNhNzA1Mi5odG1s0gEA?oc=5 (https://www.timesnews.net/courtney-whitson-middle-tennessee/image_d91903f2-948d-11ee-b864-3bcaea3a7052.html) at source Kingsport Times News.
+
+----------
+
+
+
+----------
+
+
+Title: Kingsport leaders hope to preserve Broad Street buildings with proposed historic zoning - WJHL-TV News Channel 11 
+ Original URL: https://news.google.com/rss/articles/CBMieGh0dHBzOi8vd3d3LndqaGwuY29tL25ld3MvbG9jYWwva2luZ3Nwb3J0LWxlYWRlcnMtaG9wZS10by1wcmVzZXJ2ZS1icm9hZC1zdHJlZXQtYnVpbGRpbmdzLXdpdGgtcHJvcG9zZWQtaGlzdG9yaWMtem9uaW5nL9IBfGh0dHBzOi8vd3d3LndqaGwuY29tL25ld3MvbG9jYWwva2luZ3Nwb3J0LWxlYWRlcnMtaG9wZS10by1wcmVzZXJ2ZS1icm9hZC1zdHJlZXQtYnVpbGRpbmdzLXdpdGgtcHJvcG9zZWQtaGlzdG9yaWMtem9uaW5nL2FtcC8?oc=5
+Final URL: https://www.wjhl.com/news/local/kingsport-leaders-hope-to-preserve-broad-street-buildings-with-proposed-historic-zoning/
+
+-----
+Out:array(4) {
+  [0]=>
+  string(7) "Gallery"
+  [1]=>
+  string(5) "Video"
+  [2]=>
+  string(5) "Video"
+  [3]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Kingsport leaders hope to preserve Broad Street buildings with proposed historic zoning - WJHL-TV News Channel 11 from link https://news.google.com/rss/articles/CBMieGh0dHBzOi8vd3d3LndqaGwuY29tL25ld3MvbG9jYWwva2luZ3Nwb3J0LWxlYWRlcnMtaG9wZS10by1wcmVzZXJ2ZS1icm9hZC1zdHJlZXQtYnVpbGRpbmdzLXdpdGgtcHJvcG9zZWQtaGlzdG9yaWMtem9uaW5nL9IBfGh0dHBzOi8vd3d3LndqaGwuY29tL25ld3MvbG9jYWwva2luZ3Nwb3J0LWxlYWRlcnMtaG9wZS10by1wcmVzZXJ2ZS1icm9hZC1zdHJlZXQtYnVpbGRpbmdzLXdpdGgtcHJvcG9zZWQtaGlzdG9yaWMtem9uaW5nL2FtcC8?oc=5 (https://www.wjhl.com/news/local/kingsport-leaders-hope-to-preserve-broad-street-buildings-with-proposed-historic-zoning/) at source WJHL-TV News Channel 11.
+
+----------
+
+
+
+----------
+
+
+Title: Missing Tennessee mom had been 'spiraling down' due to 'drugs' before she vanished: family - New York Post  
+ Original URL: https://news.google.com/rss/articles/CBMiZWh0dHBzOi8vbnlwb3N0LmNvbS8yMDIzLzEyLzA2L25ld3MveW91bmctbW9tcy1kaXNhcHBlYXJhbmNlLWNvdWxkLWFic29sdXRlbHktYmUtZHJ1Zy1yZWxhdGVkLXN0ZXBtb20v0gFpaHR0cHM6Ly9ueXBvc3QuY29tLzIwMjMvMTIvMDYvbmV3cy95b3VuZy1tb21zLWRpc2FwcGVhcmFuY2UtY291bGQtYWJzb2x1dGVseS1iZS1kcnVnLXJlbGF0ZWQtc3RlcG1vbS9hbXAv?oc=5
+Final URL: https://nypost.com/2023/12/06/news/young-moms-disappearance-could-absolutely-be-drug-related-stepmom/
+
+-----
+Out:array(75) {
+  [0]=>
+  string(4) "News"
+  [1]=>
+  string(9) "exclusive"
+  [2]=>
+  string(8) "Facebook"
+  [3]=>
+  string(7) "Twitter"
+  [4]=>
+  string(9) "Flipboard"
+  [5]=>
+  string(8) "WhatsApp"
+  [6]=>
+  string(5) "Email"
+  [7]=>
+  string(4) "Copy"
+  [8]=>
+  string(16) "Social Links for"
+  [9]=>
+  string(19) "View Author Archive"
+  [10]=>
+  string(16) "Email the Author"
+  [11]=>
+  string(19) "Get author RSS feed"
+  [12]=>
+  string(10) "(required)"
+  [13]=>
+  string(10) "(required)"
+  [14]=>
+  string(10) "(required)"
+  [15]=>
+  string(57) "Thanks for contacting us. We've received your submission."
+  [16]=>
+  string(9) "Published"
+  [17]=>
+  string(26) "Dec. 6, 2023, 6:42 p.m. ET"
+  [18]=>
+  string(8) "More On:"
+  [19]=>
+  string(185) "Layla Santenello, 21, had been struggling with addiction and family issues when she was last seen in Kingsport around June 26, her stepmother, Brittany Zeitler, told The Post Wednesday."
+  [20]=>
+  string(85) "“Layla was spiraling down,” Zeitler said of the weeks before the mom disappeared."
+  [21]=>
+  string(182) "Santanello had been addicted to fentanyl and heroin for the past several years, Zeitler added – noting that drugs could “absolutely” be related to the young mom’s vanishing."
+  [22]=>
+  string(54) "“All of this revolves around drugs,” she insisted."
+  [23]=>
+  string(157) "Two weeks before her last sighting, Santanello lost temporary custody of her two-year-old daughter to her mother, Jennifer Santanello, Zeitler told The Post."
+  [24]=>
+  string(149) "The next family court appearance was set for June 28 – two days after Zeitler and Santanello’s father reported the young woman missing to police."
+  [25]=>
+  string(1) "5"
+  [26]=>
+  string(28) "Courtesy Jennifer Santanello"
+  [27]=>
+  string(160) "Santenello was last seen barefoot and looking disoriented at the Marble Slab Creamery in Kingsport’s East Stone Commons Shopping Center, initial reports said."
+  [28]=>
+  string(94) "Now, however, the family believes these early claims may be unreliable, Zeitler told The Post."
+  [29]=>
+  string(253) "Thanks to a private investigator, she explained, Santonello’s father and stepmother believe her last whereabouts may have been near the Americourt motel, where Santonello is believed to have stayed after couch-surfing with friends before she vanished."
+  [30]=>
+  string(122) "In the days leading up to her disappearance, Santonello was in the process of separating from her boyfriend, Zeitler said."
+  [31]=>
+  string(1) "5"
+  [32]=>
+  string(16) "Brittany Zeitler"
+  [33]=>
+  string(135) "“She was breaking away from her boyfriend. She probably at some point realized that she can have and do better,” the stepmom noted."
+  [34]=>
+  string(98) "As part of the process, Santonello’s loved ones believe she may have grown close to another man."
+  [35]=>
+  string(113) "“She didn’t have a ‘secret lover,’ I wouldn’t say that,” Zeitler said, referring to previous reports."
+  [36]=>
+  string(80) "“She was seeking loving, tender care because she was running,” Zeitler said."
+  [37]=>
+  string(133) "The new man – who Santonello’s family has not named – even let Santonello stay with him for a few nights before she vanished."
+  [38]=>
+  string(1) "5"
+  [39]=>
+  string(16) "Brittany Zeitler"
+  [40]=>
+  string(218) "As the family tries to piece together what may have happened to Santonello, they are now going through months of old footage from a business near the Americourt in the hopes that the young woman will show up on-screen."
+  [41]=>
+  string(122) "“I know there is something wrong, along with her father, he truly believes that something is wrong,” Zeitler lamented."
+  [42]=>
+  string(171) "“[Layla] would have called, she would have reached out. She was very dependable on her family. Not hearing from her at all, in five months [is not normal],” she added."
+  [43]=>
+  string(1) "5"
+  [44]=>
+  string(16) "Brittany Zeitler"
+  [45]=>
+  string(182) "Zeitler and Santonello’s father are currently at odds with Santonello’s mother, who has said she believes her daughter may have been the victim of a serial killer or trafficking."
+  [46]=>
+  string(146) "“Even if somebody had her, or if this is a trafficking matter, I truly believe that she still would have been spotted,” Zeitler told The Post."
+  [47]=>
+  string(142) "“We are going with what the [Tennessee Bureau of Investigation] has, and that is [she was seen] June 26 near the Americourt,” she claimed."
+  [48]=>
+  string(131) "Five months after Santonello was last seen, her loved ones are exhausted – but vowed they would not stop until they get answers."
+  [49]=>
+  string(1) "5"
+  [50]=>
+  string(16) "Brittany Zeitler"
+  [51]=>
+  string(112) "“Did we think we would be in this very position right now, five months later? Absolutely not,” Zeitler said."
+  [52]=>
+  string(101) "“We need to get the closure that we need not just for ourselves but for her daughter,” she added."
+  [53]=>
+  string(76) "“Saying ‘I don’t know what happened to your mom’ is not feasible.”"
+  [54]=>
+  string(195) "Local authorities still “don’t know the circumstances” of Santonello’s disappearance and “are open to all possibilities,” the Kingsport Police Department told The Post in a statement."
+  [55]=>
+  string(155) "Zeitler and other members of Santonello’s family have launched a GoFundMe, “Layla’s Search & Rescue Mission” to raise money for the private search."
+  [56]=>
+  string(8) "Facebook"
+  [57]=>
+  string(7) "Twitter"
+  [58]=>
+  string(9) "Flipboard"
+  [59]=>
+  string(8) "WhatsApp"
+  [60]=>
+  string(5) "Email"
+  [61]=>
+  string(4) "Copy"
+  [62]=>
+  string(11) "Filed under"
+  [63]=>
+  string(9) "Read Next"
+  [64]=>
+  string(13) "on NYPost.com"
+  [65]=>
+  string(40) "This story has been shared 98,387 times."
+  [66]=>
+  string(6) "98,387"
+  [67]=>
+  string(40) "This story has been shared 88,702 times."
+  [68]=>
+  string(6) "88,702"
+  [69]=>
+  string(40) "This story has been shared 60,306 times."
+  [70]=>
+  string(6) "60,306"
+  [71]=>
+  string(6) "Now on"
+  [72]=>
+  string(8) "Page Six"
+  [73]=>
+  string(7) "Decider"
+  [74]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Missing Tennessee mom had been 'spiraling down' due to 'drugs' before she vanished: family - New York Post  from link https://news.google.com/rss/articles/CBMiZWh0dHBzOi8vbnlwb3N0LmNvbS8yMDIzLzEyLzA2L25ld3MveW91bmctbW9tcy1kaXNhcHBlYXJhbmNlLWNvdWxkLWFic29sdXRlbHktYmUtZHJ1Zy1yZWxhdGVkLXN0ZXBtb20v0gFpaHR0cHM6Ly9ueXBvc3QuY29tLzIwMjMvMTIvMDYvbmV3cy95b3VuZy1tb21zLWRpc2FwcGVhcmFuY2UtY291bGQtYWJzb2x1dGVseS1iZS1kcnVnLXJlbGF0ZWQtc3RlcG1vbS9hbXAv?oc=5 (https://nypost.com/2023/12/06/news/young-moms-disappearance-could-absolutely-be-drug-related-stepmom/) at source New York Post .
+
+----------
+
+
+
+----------
+
+
+Title: Riley Cole Obituary (2023) - Richlands, VA - The Virginia Mountaineer - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiXWh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy92aXJnaW5pYW1vdW50YWluZWVyL25hbWUvcmlsZXktY29sZS1vYml0dWFyeT9pZD01Mzc2OTUxONIBAA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/virginiamountaineer/name/riley-cole-obituary?id=53769518
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Riley Cole Obituary (2023) - Richlands, VA - The Virginia Mountaineer - Legacy.com from link https://news.google.com/rss/articles/CBMiXWh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy92aXJnaW5pYW1vdW50YWluZWVyL25hbWUvcmlsZXktY29sZS1vYml0dWFyeT9pZD01Mzc2OTUxONIBAA?oc=5 (https://www.legacy.com/us/obituaries/virginiamountaineer/name/riley-cole-obituary?id=53769518) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: Kingsport community coming together to raise awareness for missing endangered young adults - WCYB 
+ Original URL: https://news.google.com/rss/articles/CBMidmh0dHBzOi8vd2N5Yi5jb20vbmV3cy9sb2NhbC9raW5nc3BvcnQtY29tbXVuaXR5LWNvbWluZy10b2dldGhlci10by1yYWlzZS1hd2FyZW5lc3MtZm9yLW1pc3NpbmctZW5kYW5nZXJlZC15b3VuZy1hZHVsdHPSAXpodHRwczovL3djeWIuY29tL2FtcC9uZXdzL2xvY2FsL2tpbmdzcG9ydC1jb21tdW5pdHktY29taW5nLXRvZ2V0aGVyLXRvLXJhaXNlLWF3YXJlbmVzcy1mb3ItbWlzc2luZy1lbmRhbmdlcmVkLXlvdW5nLWFkdWx0cw?oc=5
+Final URL: https://wcyb.com/news/local/kingsport-community-coming-together-to-raise-awareness-for-missing-endangered-young-adults
+
+-----
+Out:array(33) {
+  [0]=>
+  string(45) "Thu, 07 Dec 2023 19:32:03 GMT (1701977523114)"
+  [1]=>
+  string(40) "9890f0fd01927b7e4ea406a5605d4b397f9985b2"
+  [2]=>
+  string(40) "441c1ada281ba9033d861a88cd6132c96b6ce6fe"
+  [3]=>
+  string(2) "30"
+  [4]=>
+  string(2) "59"
+  [5]=>
+  string(2) "66"
+  [6]=>
+  string(0) ""
+  [7]=>
+  string(0) ""
+  [8]=>
+  string(0) ""
+  [9]=>
+  string(0) ""
+  [10]=>
+  string(0) ""
+  [11]=>
+  string(97) "Kingsport community coming together to raise awareness for missing endangered young adults (WCYB)"
+  [12]=>
+  string(27) "KINGSPORT, Tenn. (WCYB) —"
+  [13]=>
+  string(60) "Layla Santanello, 21, was last seen on June 27 in Kingsport."
+  [14]=>
+  string(92) "Four months later, 19-year-old Hollynn Snapp was last seen on October 15, also in Kingsport."
+  [15]=>
+  string(69) "Hollynn is 4’8” tall, 110 pounds, with brown hair and hazel eyes."
+  [16]=>
+  string(89) "Layla is 4'10" tall and weighs approximately 135 pounds. with blonde hair and brown eyes."
+  [17]=>
+  string(102) "According to the Tennessee Bureau of Investigation, both women are considered endangered young adults."
+  [18]=>
+  string(93) "Since then, their families have been doing everything possible to bring their daughters home."
+  [19]=>
+  string(84) "A march for the two women will be held on Thursday at 5 p.m. at J Fred Johnson Park."
+  [20]=>
+  string(161) "The goal of the event is to spread the word about their disappearances and to encourage anyone who may have any information on their whereabouts to come forward."
+  [21]=>
+  string(396) "“I think one of the biggest misconceptions in missing person cases is that the local community knows,” said community advocate Trevor Lee. “There are so many local people who have no idea, so I think it's about getting everyone's eyes on these cases and keeping their eyes on them because sometimes it takes one person to have an answer or a tip that could lead investigators to answers.”"
+  [22]=>
+  string(158) "Lee helped organize the march and told News 5 that he speaks with both families almost daily and tries to find any way possible to bring their daughters home."
+  [23]=>
+  string(391) "“Just offer my support and do things like put flyers up, social media, different ways that we can help them get the word out so they're not alone,” added Lee. “Showing up to events like these is big but also just sharing on social media, word of mouth and social media gets things around so quickly. It’s just a matter of keeping their faces out there and getting new eyes on these.""
+  [24]=>
+  string(142) "Anyone with information regarding the whereabouts of these two women is asked to call the Tennessee Bureau of Investigation at 1-800-TBI-FIND."
+  [25]=>
+  string(0) ""
+  [26]=>
+  string(0) ""
+  [27]=>
+  string(0) ""
+  [28]=>
+  string(0) ""
+  [29]=>
+  string(0) ""
+  [30]=>
+  string(11) "Loading ..."
+  [31]=>
+  string(0) ""
+  [32]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Kingsport community coming together to raise awareness for missing endangered young adults - WCYB from link https://news.google.com/rss/articles/CBMidmh0dHBzOi8vd2N5Yi5jb20vbmV3cy9sb2NhbC9raW5nc3BvcnQtY29tbXVuaXR5LWNvbWluZy10b2dldGhlci10by1yYWlzZS1hd2FyZW5lc3MtZm9yLW1pc3NpbmctZW5kYW5nZXJlZC15b3VuZy1hZHVsdHPSAXpodHRwczovL3djeWIuY29tL2FtcC9uZXdzL2xvY2FsL2tpbmdzcG9ydC1jb21tdW5pdHktY29taW5nLXRvZ2V0aGVyLXRvLXJhaXNlLWF3YXJlbmVzcy1mb3ItbWlzc2luZy1lbmRhbmdlcmVkLXlvdW5nLWFkdWx0cw?oc=5 (https://wcyb.com/news/local/kingsport-community-coming-together-to-raise-awareness-for-missing-endangered-young-adults) at source WCYB.
+
+----------
+
+
+
+----------
+
+
+Title: Berniece Strickler Holt | Obituaries | timesnews.net - Kingsport Times News 
+ Original URL: https://news.google.com/rss/articles/CBMibGh0dHBzOi8vd3d3LnRpbWVzbmV3cy5uZXQvb2JpdHVhcnkvYmVybmllY2Utc3RyaWNrbGVyLWhvbHQvYXJ0aWNsZV81ZGRhYjhmOC05NDY5LTExZWUtOWU5NS0wZjI0NzgyMzkwZjkuaHRtbNIBAA?oc=5
+Final URL: https://www.timesnews.net/obituary/berniece-strickler-holt/article_5ddab8f8-9469-11ee-9e95-0f24782390f9.html
+
+-----
+Out:array(35) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(23) "Berniece Strickler Holt"
+  [2]=>
+  string(8) "Facebook"
+  [3]=>
+  string(7) "Twitter"
+  [4]=>
+  string(8) "WhatsApp"
+  [5]=>
+  string(8) "LinkedIn"
+  [6]=>
+  string(3) "SMS"
+  [7]=>
+  string(5) "Email"
+  [8]=>
+  string(8) "Facebook"
+  [9]=>
+  string(7) "Twitter"
+  [10]=>
+  string(8) "WhatsApp"
+  [11]=>
+  string(8) "LinkedIn"
+  [12]=>
+  string(3) "SMS"
+  [13]=>
+  string(5) "Email"
+  [14]=>
+  string(5) "Print"
+  [15]=>
+  string(17) "Copy article link"
+  [16]=>
+  string(4) "Save"
+  [17]=>
+  string(259) "Berniece Strickler Holt, 89, passed away on December 5, 2023, at Bristol Hospice House, after a fall in her home. She was a 1952 graduate from Blountville High School, and a member of Cassidy Methodist Church, where she worked in many positions in the church."
+  [18]=>
+  string(282) "She was preceded in death by her beloved husband, Dick Holt in 1994; her parents, Jim and Sara Kate Strickler; her siblings, Jasper and Wanda Strickler, J.W. and Chris Strickler, Forrest Strickler, Alvin Strickler, Bea Elmore, Betty and Fred Davenport, Charles and Shelia Strickler."
+  [19]=>
+  string(229) "Survivors include her brother, Clarence and Helen Strickler; sister, Charlsie and Tommy Poore; sisters-in-law, Frances Strickler and Iva Strickler; brother-in-law, Paul Elmore; many nieces and nephews; and her beloved cat, Boots."
+  [20]=>
+  string(200) "The family will receive friends from 11:00 a.m. to 12:00 p.m. on Friday, December 8, 2023, at Hamlett-Dobson Funeral Homes, Kingsport. The funeral service will follow with Dr. Tom Hancock officiating."
+  [21]=>
+  string(0) ""
+  [22]=>
+  string(46) "Burial will follow at East Lawn Memorial Park."
+  [23]=>
+  string(242) "Pallbearers will be Josh Horner, Billy Wayne Holt, Luke Lett, Brayden Templeton, Kelly Wayne Strickler, and Joey Strickler. Honorary pallbearers will be Freddie Davenport, Mark Strickler, David Strickler, Jackie Strickler, and Jeff Strickler."
+  [24]=>
+  string(240) "In lieu of flowers, memorial contributions may be made to Cassidy Methodist Church, 5801 Memorial Blvd., Kingsport, TN 37664 or Emory United Methodist Church, 425 Emory Church Rd., Kingsport, TN 37664, where she was a member for many years."
+  [25]=>
+  string(8) "Facebook"
+  [26]=>
+  string(7) "Twitter"
+  [27]=>
+  string(8) "WhatsApp"
+  [28]=>
+  string(8) "LinkedIn"
+  [29]=>
+  string(3) "SMS"
+  [30]=>
+  string(5) "Email"
+  [31]=>
+  string(5) "Print"
+  [32]=>
+  string(17) "Copy article link"
+  [33]=>
+  string(4) "Save"
+  [34]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Berniece Strickler Holt | Obituaries | timesnews.net - Kingsport Times News from link https://news.google.com/rss/articles/CBMibGh0dHBzOi8vd3d3LnRpbWVzbmV3cy5uZXQvb2JpdHVhcnkvYmVybmllY2Utc3RyaWNrbGVyLWhvbHQvYXJ0aWNsZV81ZGRhYjhmOC05NDY5LTExZWUtOWU5NS0wZjI0NzgyMzkwZjkuaHRtbNIBAA?oc=5 (https://www.timesnews.net/obituary/berniece-strickler-holt/article_5ddab8f8-9469-11ee-9e95-0f24782390f9.html) at source Kingsport Times News.
+
+----------
+
+
+
+----------
+
+
+Title: Commemoration Classic honors African-American athletes | Local News - Kingsport Times News 
+ Original URL: https://news.google.com/rss/articles/CBMinwFodHRwczovL3d3dy50aW1lc25ld3MubmV0L25ld3MvbG9jYWwtbmV3cy9jb21tZW1vcmF0aW9uLWNsYXNzaWMtaG9ub3JzLWFmcmljYW4tYW1lcmljYW4tYXRobGV0ZXMtdGhpcy13ZWVrZW5kL2FydGljbGVfY2U0ZWI3ZmMtOTQ3Mi0xMWVlLWE0M2QtNDMwOGI3MzE0MWI1Lmh0bWzSAQA?oc=5
+Final URL: https://www.timesnews.net/news/local-news/commemoration-classic-honors-african-american-athletes-this-weekend/article_ce4eb7fc-9472-11ee-a43d-4308b73141b5.html
+
+-----
+Out:array(94) {
+  [0]=>
+  string(8) "featured"
+  [1]=>
+  string(67) "Commemoration Classic honors African-American athletes this weekend"
+  [2]=>
+  string(8) "Reporter"
+  [3]=>
+  string(12) "Author email"
+  [4]=>
+  string(8) "Facebook"
+  [5]=>
+  string(7) "Twitter"
+  [6]=>
+  string(8) "WhatsApp"
+  [7]=>
+  string(8) "LinkedIn"
+  [8]=>
+  string(3) "SMS"
+  [9]=>
+  string(5) "Email"
+  [10]=>
+  string(215) "Pictured above, replica Douglass of Kingsport Jerseys. Players with the Dobyns-Bennett High School boys basketball team will be wearing the throwback jerseys to help commemorate African-American players of the past."
+  [11]=>
+  string(12) "Calvin Sneed"
+  [12]=>
+  string(8) "Facebook"
+  [13]=>
+  string(7) "Twitter"
+  [14]=>
+  string(8) "WhatsApp"
+  [15]=>
+  string(8) "LinkedIn"
+  [16]=>
+  string(3) "SMS"
+  [17]=>
+  string(5) "Email"
+  [18]=>
+  string(5) "Print"
+  [19]=>
+  string(17) "Copy article link"
+  [20]=>
+  string(4) "Save"
+  [21]=>
+  string(8) "Facebook"
+  [22]=>
+  string(7) "Twitter"
+  [23]=>
+  string(8) "WhatsApp"
+  [24]=>
+  string(8) "LinkedIn"
+  [25]=>
+  string(3) "SMS"
+  [26]=>
+  string(5) "Email"
+  [27]=>
+  string(5) "Print"
+  [28]=>
+  string(17) "Copy article link"
+  [29]=>
+  string(4) "Save"
+  [30]=>
+  string(127) "KINGSPORT — Forward/Guard Charlie McHugh is the lone senior on Dobyns-Bennett High School’s boys basketball team this year."
+  [31]=>
+  string(134) "As a result, he’s participated in every commemoration game D-B has played to honor Kingsport’s former Douglass High School Tigers."
+  [32]=>
+  string(191) "“It’s going to be a lot of fun celebrating the legacies of some pretty good teams,” McHugh said. “I like that we keep our histories alive and intact and that we study them closely.”"
+  [33]=>
+  string(0) ""
+  [34]=>
+  string(241) "Douglass, along with the other former African-American high schools in the region closed in 1965-66 as a result of desegregation. Gone were the storied athletic teams whose exceptional sports valor was legendary in East Tennessee and beyond."
+  [35]=>
+  string(71) "Dobyns-Bennett has found a way to keep the legacy of those teams alive."
+  [36]=>
+  string(156) "D-B led the way in the region a few years ago with a simple suggestion ... why not dress the basketball team in the colors of the Douglass Tigers at a game?"
+  [37]=>
+  string(99) "The opposing team might also wear the colors of the former all-Black school in their own community."
+  [38]=>
+  string(138) "That seed has now blossomed into yearly tribute games with other schools joining the bandwagon to honor their own former basketball teams."
+  [39]=>
+  string(197) "The Commemoration Classic on Friday and Saturday at the Meadowview Convention Center will be a collection of today’s competitions with today’s athletes, but dressed in uniforms from years past."
+  [40]=>
+  string(106) "Former players, fans and their stories are invited to share their wealth of knowledge to a new generation."
+  [41]=>
+  string(89) "The event is sponsored by Lead Undivided, a program of the Kingsport Chamber of Commerce."
+  [42]=>
+  string(623) "“Wearing the replica uniforms of the former players is our way of paying respects to some great teams of the past,” D-B boys head basketball Coach Chris Poore said. “Sometimes it’s not just about the uniforms. Some of their storied basketball legacies get lost in the history of sports in Kingsport and the surrounding area, and we don’t want those legacies to fall by the wayside. Many of the great players and their descendants are still with us today and we hope they can come out to the games and share their stories. Our young people don’t know what they’re missing and we want to remind them of that.”"
+  [43]=>
+  string(192) "That thought was echoed by Mike McMeans, boys head basketball coach at Tennessee High School in Bristol, whose team will represent the former Slater High School Wolves in the upcoming classic."
+  [44]=>
+  string(60) "His teams have also participated in previous commemorations."
+  [45]=>
+  string(388) "“When we did this the past few times dressed in the Slater colors” he said, “it was a treat watching our folks listening to the former Slater players and fans, hearing how proud they were playing basketball with their friends back in the day. To have that pride in their school is something that stuck with me personally and made an impression with our players for years to come.”"
+  [46]=>
+  string(364) "“Basketball is almost a universal language,” he added. “It’s one of those backyard sports that brings community kids together. It’s fast-paced, the scoring is big, you can simply get together with your buddies in the neighborhood with just one hoop. That’s what we saw in the former African-American teams from our local communities back in the day.”"
+  [47]=>
+  string(105) "So, who’s coming to the Commemoration Classic and which former teams will be represented at Meadowview?"
+  [48]=>
+  string(189) "In the first boys game on Friday at 6:30 p.m., Tennessee High (representing Slater High) will play Austin-East of Knoxville (representing that city’s former all-Black Austin High School)."
+  [49]=>
+  string(176) "In the second game that night, Dobyns-Bennett (representing Douglass of Kingsport) will play Knoxville West High School (representing the former Rule High School of Knoxville)."
+  [50]=>
+  string(46) "Saturday has a triple- header on the schedule."
+  [51]=>
+  string(211) "The first game at noon features Tennessee High (Slater) facing Knoxville West (Rule). The second game at 1:30 p.m. will have Austin-East (Austin) facing off against Morristown West High School (Morristown West)."
+  [52]=>
+  string(146) "The last game at 3 p.m. is the battle of the two Douglass’s. Dobyns-Bennett (Douglass-Kingsport) versus Virginia High School (Douglass-Bristol)."
+  [53]=>
+  string(238) "Of course, there were other former African-American schools in East Tennessee and Southwest Virginia that because of scheduling conflicts with ongoing games, could not participate in the classic this year, but that could change next year."
+  [54]=>
+  string(148) "Coach Poore said the idea is for more schools representing the former African-American schools in their communities to take part and grow the event."
+  [55]=>
+  string(262) "“The feedback has been extremely positive,” he said. “We’re working on it for next year, perhaps changing the time when we’re out of school and coordinating when schools have open dates on their schedules, so that we can add more teams to the field.”"
+  [56]=>
+  string(88) "D-B assistant coach James Scales sees an even bigger role for the Commemoration Classic."
+  [57]=>
+  string(283) "“We want it to become a nationally-recognized event, to celebrate the schools of African-American heritage, through basketball,” he said. “When they slip on the colors of the former schools, they are reliving history that others may have heard about, but did not know about.”"
+  [58]=>
+  string(458) "“Our D-B boys teams have toured the Douglass Room at V.O. Dobbins and saw the trophies the Tigers won,” he said. “We’ve talked to former players, we’ve heard their stories of competition, how they would key on certain players and just outmuscle them in offense and defense. Our players were in awe of the athleticism. Story after story, play after play, those rivalries speak volumes to the legacies that need to be passed on to future generations."
+  [59]=>
+  string(104) "“Awareness and celebration. Both at the same time. That’s what these tribute games are all about.”"
+  [60]=>
+  string(105) "The Commemoration Classic has already made an impression on one Dobyns-Bennett player who’s been there."
+  [61]=>
+  string(82) "Charlie McHugh says he’ll always remember his experience with the tribute games."
+  [62]=>
+  string(263) "“I’m glad the younger guys can learn about this type of history and know another side of competition that was just as strong,” he says. “Back then the players at Douglass got the recognition, but they didn’t get a lot of love from the greater community."
+  [63]=>
+  string(164) "“The commemoration games are a good start at fixing that. Get ready for some great competition. You’ll learn as we did about true legacy basketball,” he says."
+  [64]=>
+  string(79) "React to this article and join our community of readers sharing their feedback."
+  [65]=>
+  string(4) "Love"
+  [66]=>
+  string(1) "0"
+  [67]=>
+  string(5) "Funny"
+  [68]=>
+  string(1) "0"
+  [69]=>
+  string(3) "Wow"
+  [70]=>
+  string(1) "0"
+  [71]=>
+  string(3) "Sad"
+  [72]=>
+  string(1) "0"
+  [73]=>
+  string(5) "Angry"
+  [74]=>
+  string(1) "0"
+  [75]=>
+  string(8) "Facebook"
+  [76]=>
+  string(7) "Twitter"
+  [77]=>
+  string(8) "WhatsApp"
+  [78]=>
+  string(8) "LinkedIn"
+  [79]=>
+  string(3) "SMS"
+  [80]=>
+  string(5) "Email"
+  [81]=>
+  string(5) "Print"
+  [82]=>
+  string(17) "Copy article link"
+  [83]=>
+  string(4) "Save"
+  [84]=>
+  string(8) "Reporter"
+  [85]=>
+  string(12) "Author email"
+  [86]=>
+  string(0) ""
+  [87]=>
+  string(0) ""
+  [88]=>
+  string(0) ""
+  [89]=>
+  string(0) ""
+  [90]=>
+  string(0) ""
+  [91]=>
+  string(0) ""
+  [92]=>
+  string(0) ""
+  [93]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Commemoration Classic honors African-American athletes | Local News - Kingsport Times News from link https://news.google.com/rss/articles/CBMinwFodHRwczovL3d3dy50aW1lc25ld3MubmV0L25ld3MvbG9jYWwtbmV3cy9jb21tZW1vcmF0aW9uLWNsYXNzaWMtaG9ub3JzLWFmcmljYW4tYW1lcmljYW4tYXRobGV0ZXMtdGhpcy13ZWVrZW5kL2FydGljbGVfY2U0ZWI3ZmMtOTQ3Mi0xMWVlLWE0M2QtNDMwOGI3MzE0MWI1Lmh0bWzSAQA?oc=5 (https://www.timesnews.net/news/local-news/commemoration-classic-honors-african-american-athletes-this-weekend/article_ce4eb7fc-9472-11ee-a43d-4308b73141b5.html) at source Kingsport Times News.
+
+----------
+
+
+
+----------
+
+
+Title: Junior Cyclone Swimmers place second, break more records to end season - Elizabethton.com 
+ Original URL: https://news.google.com/rss/articles/CBMibmh0dHBzOi8vd3d3LmVsaXphYmV0aHRvbi5jb20vMjAyMy8xMi8wNi9qdW5pb3ItY3ljbG9uZS1zd2ltbWVycy1wbGFjZS1zZWNvbmQtYnJlYWstbW9yZS1yZWNvcmRzLXRvLWVuZC1zZWFzb24v0gEA?oc=5
+Final URL: https://www.elizabethton.com/2023/12/06/junior-cyclone-swimmers-place-second-break-more-records-to-end-season/
+
+-----
+Out:array(15) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(0) ""
+  [2]=>
+  string(45) "Published 3:37 pm Wednesday, December 6, 2023"
+  [3]=>
+  string(626) "The Junior Cyclone Swim Team concluded their season with the East Tennessee and Southwest Virginia Middle School Championship meet on Saturday at the Kingsport Aquatic Center. The boys’ and girls’ teams combined for 438.50 points, placing fourth in a close meet against the first-place Johnson City Middle School’s 582.50 points, second-place Kingsport Middle School’s 468 points, third-place Hawkins County’s 453 points, and fifth-place Halls Middle School Teams’ 181 points. The girls’ team placed second overall behind Johnson City Middle School with a score of 317.50 to 286.50, while the boys placed fourth."
+  [4]=>
+  string(570) "Of the 45 individual swims, the Cyclones achieved 18 personal best times, secured 18 top-5 finishes, and broke three new school records. The first school record was broken by Adalynn Reece in the 25 Freestyle, finishing second with a time of 14.74. Louis Trivette set the next record, placing fourth in the 50 Butterfly with a new school best of 38.11. The boys’ 100 Freestyle relay team—comprising Trivette, Jaiden Wiles, Thomas Hill, and David Gibson—claimed second place by just 0.30 seconds, setting a new school record time of 1:04.96 in an exhilarating race."
+  [5]=>
+  string(308) "Top-5 finishes on the boys’ side were achieved by Thomas Hill in the 100 Individual Medley and 50 Breaststroke, Louis Trivette in the 100 Freestyle, Jaiden Wiles in the 200 Freestyle and 50 Backstroke, and David Gibson in the 25 Freestyle. The same four boys secured second place in their 100 Medley Relay."
+  [6]=>
+  string(38) "Get the latest news sent to your inbox"
+  [7]=>
+  string(0) ""
+  [8]=>
+  string(0) ""
+  [9]=>
+  string(732) "The girls’ relay team—comprising Ell Nekvasil, Alayna Holt, Molly Laney, and Trinity Hopwood—won the 200 Freestyle relay and secured second place in the 100 Medley Relay. Nekvasil secured two second-place finishes in the 100 Individual Medley and 50 Backstroke, while Hopwood also placed second in both the 200 Freestyle and 50 Breaststroke events. Laney took second place in the 50 Butterfly and third in the 100 Freestyle, while Holt finished fourth in both the 50 and 100 Freestyle events. Teammates Evy Nekvasil, Abigail Henry, Reece, Anna Hill, and Aria Dulaney-Markland also achieved top-5 finishes in both individual and relay events, contributing to the team’s runner-up plaque that marks the end of the 2023 season."
+  [10]=>
+  string(429) "The girls broke every record during the season, while the boys broke four. ‘Our successes this season and at this meet, in particular, are too many to name. We have watched many brand-new swimmers make amazing improvements in such a short period and hope they all return next year,’ stated Coach Kelli Broussard. The team will graduate eleven members this year, all of whom Broussard hopes will continue swimming as freshmen."
+  [11]=>
+  string(407) "Students from all Carter County Schools may join the middle school team. The next season will begin in mid-September. To prepare for the school season, students can swim for the Typhoons, a Community Involvement Program club that practices year-round and competes during the summer league season. For more information, contact the athletic department at Elizabethton High School at (423) 547-8015 ext. 1525."
+  [12]=>
+  string(0) ""
+  [13]=>
+  string(0) ""
+  [14]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Junior Cyclone Swimmers place second, break more records to end season - Elizabethton.com from link https://news.google.com/rss/articles/CBMibmh0dHBzOi8vd3d3LmVsaXphYmV0aHRvbi5jb20vMjAyMy8xMi8wNi9qdW5pb3ItY3ljbG9uZS1zd2ltbWVycy1wbGFjZS1zZWNvbmQtYnJlYWstbW9yZS1yZWNvcmRzLXRvLWVuZC1zZWFzb24v0gEA?oc=5 (https://www.elizabethton.com/2023/12/06/junior-cyclone-swimmers-place-second-break-more-records-to-end-season/) at source Elizabethton.com.
+
+----------
+
+
+
+----------
+
+
+Title: Melvia Bishop Obituary - Weber City, Virginia - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiZmh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vZnVuZXJhbC1ob21lcy9vYml0dWFyaWVzL25hbWUvbWVsdmlhLWJpc2hvcC1vYml0dWFyeT9waWQ9MjA1ODQxNzUyJnY9YmF0ZXN2aWxsZdIBAA?oc=5
+Final URL: https://www.legacy.com/funeral-homes/obituaries/name/melvia-bishop-obituary?pid=205841752&v=batesville
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Melvia Bishop Obituary - Weber City, Virginia - Legacy.com from link https://news.google.com/rss/articles/CBMiZmh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vZnVuZXJhbC1ob21lcy9vYml0dWFyaWVzL25hbWUvbWVsdmlhLWJpc2hvcC1vYml0dWFyeT9waWQ9MjA1ODQxNzUyJnY9YmF0ZXN2aWxsZdIBAA?oc=5 (https://www.legacy.com/funeral-homes/obituaries/name/melvia-bishop-obituary?pid=205841752&v=batesville) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: SCOTSVSHORNETS-084_fiBwq.jpg | | timesnews.net - Kingsport Times News 
+ Original URL: https://news.google.com/rss/articles/CBMiZmh0dHBzOi8vd3d3LnRpbWVzbmV3cy5uZXQvc2NvdHN2c2hvcm5ldHMtMDg0LWZpYndxLWpwZy9pbWFnZV8wYzdkMTg4Ni1iZDIyLTU1ZTktYjgxNS0zNTY0ZGJjZmViZjEuaHRtbNIBAA?oc=5
+Final URL: https://www.timesnews.net/scotsvshornets-084-fibwq-jpg/image_0c7d1886-bd22-55e9-b815-3564dbcfebf1.html
+
+-----
+Out:array(26) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(28) "SCOTSVSHORNETS-084_fiBwq.jpg"
+  [2]=>
+  string(36) "Maryville College Sports Information"
+  [3]=>
+  string(8) "Facebook"
+  [4]=>
+  string(7) "Twitter"
+  [5]=>
+  string(8) "WhatsApp"
+  [6]=>
+  string(8) "LinkedIn"
+  [7]=>
+  string(3) "SMS"
+  [8]=>
+  string(5) "Email"
+  [9]=>
+  string(5) "Print"
+  [10]=>
+  string(17) "Copy article link"
+  [11]=>
+  string(4) "Save"
+  [12]=>
+  string(96) "Coach Ben Fox, a Daniel Boone alumnus, led the Maryville College football team to an 8-2 season."
+  [13]=>
+  string(36) "Maryville College Sports Information"
+  [14]=>
+  string(120) "Maryville College football coach Ben Fox reached back home to Northeast Tennessee and found a fertile recruiting ground."
+  [15]=>
+  string(8) "Facebook"
+  [16]=>
+  string(7) "Twitter"
+  [17]=>
+  string(8) "WhatsApp"
+  [18]=>
+  string(8) "LinkedIn"
+  [19]=>
+  string(3) "SMS"
+  [20]=>
+  string(5) "Email"
+  [21]=>
+  string(5) "Print"
+  [22]=>
+  string(17) "Copy article link"
+  [23]=>
+  string(4) "Save"
+  [24]=>
+  string(0) ""
+  [25]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title SCOTSVSHORNETS-084_fiBwq.jpg | | timesnews.net - Kingsport Times News from link https://news.google.com/rss/articles/CBMiZmh0dHBzOi8vd3d3LnRpbWVzbmV3cy5uZXQvc2NvdHN2c2hvcm5ldHMtMDg0LWZpYndxLWpwZy9pbWFnZV8wYzdkMTg4Ni1iZDIyLTU1ZTktYjgxNS0zNTY0ZGJjZmViZjEuaHRtbNIBAA?oc=5 (https://www.timesnews.net/scotsvshornets-084-fibwq-jpg/image_0c7d1886-bd22-55e9-b815-3564dbcfebf1.html) at source Kingsport Times News.
+
+----------
+
+
+
+----------
+
+
+Title: Mary Fields Obituary (2023) - Rogersville, TN - The Rogersville Review - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiX2h0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy90aGVyb2dlcnN2aWxsZXJldmlldy9uYW1lL21hcnktZmllbGRzLW9iaXR1YXJ5P2lkPTUzNzczNTg40gEA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/therogersvillereview/name/mary-fields-obituary?id=53773588
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Mary Fields Obituary (2023) - Rogersville, TN - The Rogersville Review - Legacy.com from link https://news.google.com/rss/articles/CBMiX2h0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy90aGVyb2dlcnN2aWxsZXJldmlldy9uYW1lL21hcnktZmllbGRzLW9iaXR1YXJ5P2lkPTUzNzczNTg40gEA?oc=5 (https://www.legacy.com/us/obituaries/therogersvillereview/name/mary-fields-obituary?id=53773588) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: Hobby Lobby Locations In Tennessee - Life Flask Vendor Recipe 
+ Original URL: https://news.google.com/rss/articles/CBMiRWh0dHBzOi8vbGVnZW5keWRvc2x1YnUucGwvbWZuL2hvYmJ5LWxvYmJ5LWxvY2F0aW9ucy1pbi10ZW5uZXNzZWUuaHRtbNIBAA?oc=5
+Final URL: https://legendydoslubu.pl/mfn/hobby-lobby-locations-in-tennessee.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Hobby Lobby Locations In Tennessee - Life Flask Vendor Recipe from link https://news.google.com/rss/articles/CBMiRWh0dHBzOi8vbGVnZW5keWRvc2x1YnUucGwvbWZuL2hvYmJ5LWxvYmJ5LWxvY2F0aW9ucy1pbi10ZW5uZXNzZWUuaHRtbNIBAA?oc=5 (https://legendydoslubu.pl/mfn/hobby-lobby-locations-in-tennessee.html) at source Life Flask Vendor Recipe.
+
+----------
+
+
+
+----------
+
+
+Title: Nashville Craiglist - 1101 Mckinley Ave Pomona Ca 
+ Original URL: https://news.google.com/rss/articles/CBMiL2h0dHBzOi8vZmxpcGFtYWRyaWQuZXMvbmFzaHZpbGxlLWNyYWlnbGlzdC5odG1s0gEA?oc=5
+Final URL: https://flipamadrid.es/nashville-craiglist.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Nashville Craiglist - 1101 Mckinley Ave Pomona Ca from link https://news.google.com/rss/articles/CBMiL2h0dHBzOi8vZmxpcGFtYWRyaWQuZXMvbmFzaHZpbGxlLWNyYWlnbGlzdC5odG1s0gEA?oc=5 (https://flipamadrid.es/nashville-craiglist.html) at source 1101 Mckinley Ave Pomona Ca.
+
+----------
+
+
+
+----------
+
+
+Title: Tri-Cities Talent Fuels Big Season for Maryville College - EnergyPortal.eu 
+ Original URL: https://news.google.com/rss/articles/CBMiYWh0dHBzOi8vd3d3LmVuZXJneXBvcnRhbC5ldS9uZXdzL3RyaS1jaXRpZXMtdGFsZW50LWZ1ZWxzLWJpZy1zZWFzb24tZm9yLW1hcnl2aWxsZS1jb2xsZWdlLzU4MDk2MS_SAQA?oc=5
+Final URL: https://www.energyportal.eu/news/tri-cities-talent-fuels-big-season-for-maryville-college/580961/
+
+-----
+Out:array(16) {
+  [0]=>
+  string(10) "Categories"
+  [1]=>
+  string(11) "Post author"
+  [2]=>
+  string(9) "Post date"
+  [3]=>
+  string(0) ""
+  [4]=>
+  string(298) "Summary: The Maryville College men’s basketball team is having a standout season, and much of their success can be attributed to the talented players hailing from the Tri-Cities area. The team is benefitting from the region’s rich basketball heritage and the dedication of these local athletes."
+  [5]=>
+  string(398) "Maryville College’s men’s basketball team has been on a roll this season, and their success can be directly linked to the talent they have acquired from the Tri-Cities region. The Tri-Cities area, comprised of Bristol, Johnson City, and Kingsport, Tennessee, has always been known as a hotbed for basketball talent, and these players are making a significant impact on the team’s performance."
+  [6]=>
+  string(359) "One such standout player is Chris Morton, a talented point guard from Bristol. Morton’s exceptional ball-handling skills and court vision have greatly contributed to the team’s offensive prowess. His ability to distribute the ball effectively has resulted in numerous scoring opportunities for his teammates and has made him a valuable asset on the court."
+  [7]=>
+  string(277) "Another key player is Marcus Johnson, a forward from Kingsport. Johnson’s athleticism and scoring ability have been instrumental in Maryville College’s offensive success. His agility and rebounding skills have also made him a force to be reckoned with on the defensive end."
+  [8]=>
+  string(300) "The presence of these local talents on the Maryville College team has created a strong sense of camaraderie and community support. The Tri-Cities region takes great pride in its basketball tradition, and seeing these hometown players excel at the collegiate level has generated excitement among fans."
+  [9]=>
+  string(27) "Frequently Asked Questions:"
+  [10]=>
+  string(3) "→"
+  [11]=>
+  string(3) "←"
+  [12]=>
+  string(54) "How does Minnesota maintain its historical cemeteries?"
+  [13]=>
+  string(3) "→"
+  [14]=>
+  string(75) "Tim Allen Opens Up About Working with His Daughter in the Holiday Franchise"
+  [15]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Tri-Cities Talent Fuels Big Season for Maryville College - EnergyPortal.eu from link https://news.google.com/rss/articles/CBMiYWh0dHBzOi8vd3d3LmVuZXJneXBvcnRhbC5ldS9uZXdzL3RyaS1jaXRpZXMtdGFsZW50LWZ1ZWxzLWJpZy1zZWFzb24tZm9yLW1hcnl2aWxsZS1jb2xsZWdlLzU4MDk2MS_SAQA?oc=5 (https://www.energyportal.eu/news/tri-cities-talent-fuels-big-season-for-maryville-college/580961/) at source EnergyPortal.eu.
+
+----------
+
+
+
+----------
+
+
+Title: What's The Weather In Kingsport Tennessee - windhundsofa.de 
+ Original URL: https://news.google.com/rss/articles/CBMiRmh0dHBzOi8vd2luZGh1bmRzb2ZhLmRlL3doYXQncy10aGUtd2VhdGhlci1pbi1raW5nc3BvcnQtdGVubmVzc2VlLmh0bWzSAQA?oc=5
+Final URL: https://windhundsofa.de/what's-the-weather-in-kingsport-tennessee.html
+
+-----
+Out:array(0) {
+}
+
+Ret:int(2)
+
+Adding title What's The Weather In Kingsport Tennessee - windhundsofa.de from link https://news.google.com/rss/articles/CBMiRmh0dHBzOi8vd2luZGh1bmRzb2ZhLmRlL3doYXQncy10aGUtd2VhdGhlci1pbi1raW5nc3BvcnQtdGVubmVzc2VlLmh0bWzSAQA?oc=5 (https://windhundsofa.de/what's-the-weather-in-kingsport-tennessee.html) at source windhundsofa.de.
+
+----------
+
+
+
+----------
+
+
+Title: North Carolina Trails Project Gets Funding Boost - Blue Ridge Outdoors Magazine 
+ Original URL: https://news.google.com/rss/articles/CBMiWGh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9uZXdzL25vcnRoLWNhcm9saW5hLXRyYWlscy1wcm9qZWN0LWdldHMtZnVuZGluZy1ib29zdC_SAVhodHRwczovL3d3dy5ibHVlcmlkZ2VvdXRkb29ycy5jb20vbmV3cy9ub3J0aC1jYXJvbGluYS10cmFpbHMtcHJvamVjdC1nZXRzLWZ1bmRpbmctYm9vc3Qv?oc=5
+Final URL: https://www.blueridgeoutdoors.com/news/north-carolina-trails-project-gets-funding-boost/
+
+-----
+Out:array(3) {
+  [0]=>
+  string(9) "BRO Admin"
+  [1]=>
+  string(9) "23 Oct 23"
+  [2]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title North Carolina Trails Project Gets Funding Boost - Blue Ridge Outdoors Magazine from link https://news.google.com/rss/articles/CBMiWGh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9uZXdzL25vcnRoLWNhcm9saW5hLXRyYWlscy1wcm9qZWN0LWdldHMtZnVuZGluZy1ib29zdC_SAVhodHRwczovL3d3dy5ibHVlcmlkZ2VvdXRkb29ycy5jb20vbmV3cy9ub3J0aC1jYXJvbGluYS10cmFpbHMtcHJvamVjdC1nZXRzLWZ1bmRpbmctYm9vc3Qv?oc=5 (https://www.blueridgeoutdoors.com/news/north-carolina-trails-project-gets-funding-boost/) at source Blue Ridge Outdoors Magazine.
+
+----------
+
+
+
+----------
+
+
+Title: Hazel Dixon Obituary - Farris Funeral Service, Inc. – Main Street Chapel - 2023 - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiSmh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9uYW1lL2hhemVsLWRpeG9uLW9iaXR1YXJ5P2lkPTUzNzc4ODM30gEA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/name/hazel-dixon-obituary?id=53778837
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Hazel Dixon Obituary - Farris Funeral Service, Inc. – Main Street Chapel - 2023 - Legacy.com from link https://news.google.com/rss/articles/CBMiSmh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9uYW1lL2hhemVsLWRpeG9uLW9iaXR1YXJ5P2lkPTUzNzc4ODM30gEA?oc=5 (https://www.legacy.com/us/obituaries/name/hazel-dixon-obituary?id=53778837) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: Tennessee task force considers rejecting $1.8 billion in federal education funds - WCYB 
+ Original URL: https://news.google.com/rss/articles/CBMi3wFodHRwczovL3djeWIuY29tL25ld3MvbG9jYWwvdGVubmVzc2VlLXRhc2stZm9yY2UtY29uc2lkZXJzLXJlamVjdGluZy0xOC1iaWxsaW9uLWluLWZlZGVyYWwtZWR1Y2F0aW9uLWZ1bmRzLXNlbi1qb24tbHVuZGJlcmctYnJpc3RvbC10ZW5uZXNzZWUtZGVlcC1kaXZlLWNvbW1pdHRlZS1kZXBhcnRtZW50LW9mLWVuZXJneS1kZXBhcnRtZW50LW9mLWVkdWNhdGlvbi1yb3RjLWRpc2N1c3Npb25z0gHjAWh0dHBzOi8vd2N5Yi5jb20vYW1wL25ld3MvbG9jYWwvdGVubmVzc2VlLXRhc2stZm9yY2UtY29uc2lkZXJzLXJlamVjdGluZy0xOC1iaWxsaW9uLWluLWZlZGVyYWwtZWR1Y2F0aW9uLWZ1bmRzLXNlbi1qb24tbHVuZGJlcmctYnJpc3RvbC10ZW5uZXNzZWUtZGVlcC1kaXZlLWNvbW1pdHRlZS1kZXBhcnRtZW50LW9mLWVuZXJneS1kZXBhcnRtZW50LW9mLWVkdWNhdGlvbi1yb3RjLWRpc2N1c3Npb25z?oc=5
+Final URL: https://wcyb.com/news/local/tennessee-task-force-considers-rejecting-18-billion-in-federal-education-funds-sen-jon-lundberg-bristol-tennessee-deep-dive-committee-department-of-energy-department-of-education-rotc-discussions
+
+-----
+Out:array(26) {
+  [0]=>
+  string(45) "Thu, 07 Dec 2023 19:32:25 GMT (1701977545816)"
+  [1]=>
+  string(40) "9890f0fd01927b7e4ea406a5605d4b397f9985b2"
+  [2]=>
+  string(40) "441c1ada281ba9033d861a88cd6132c96b6ce6fe"
+  [3]=>
+  string(2) "30"
+  [4]=>
+  string(2) "59"
+  [5]=>
+  string(2) "66"
+  [6]=>
+  string(0) ""
+  [7]=>
+  string(0) ""
+  [8]=>
+  string(0) ""
+  [9]=>
+  string(0) ""
+  [10]=>
+  string(0) ""
+  [11]=>
+  string(93) "Tennessee task force considers rejecting $1.8 billion in federal education funds (WCYB Photo)"
+  [12]=>
+  string(31) "BRISTOL, Tenn. (WCYB)  â€”"
+  [13]=>
+  string(80) "Right now, the state receives roughly $1.8 billion in federal education funding."
+  [14]=>
+  string(86) "Should it reject the funds, Tennessee would be the first state in the nation to do so."
+  [15]=>
+  string(132) "Republican Sen. Jon Lundberg, of Bristol, says the goal of this group is to "do a deep dive" into the funding coming into the state."
+  [16]=>
+  string(115) "News 5 first reported this idea in October, and asked Lundberg this week, where work from the committee stands now."
+  [17]=>
+  string(81) "Lundberg says he anticipates the discussions picking up again after the holidays."
+  [18]=>
+  string(0) ""
+  [19]=>
+  string(0) ""
+  [20]=>
+  string(0) ""
+  [21]=>
+  string(0) ""
+  [22]=>
+  string(0) ""
+  [23]=>
+  string(11) "Loading ..."
+  [24]=>
+  string(0) ""
+  [25]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Tennessee task force considers rejecting $1.8 billion in federal education funds - WCYB from link https://news.google.com/rss/articles/CBMi3wFodHRwczovL3djeWIuY29tL25ld3MvbG9jYWwvdGVubmVzc2VlLXRhc2stZm9yY2UtY29uc2lkZXJzLXJlamVjdGluZy0xOC1iaWxsaW9uLWluLWZlZGVyYWwtZWR1Y2F0aW9uLWZ1bmRzLXNlbi1qb24tbHVuZGJlcmctYnJpc3RvbC10ZW5uZXNzZWUtZGVlcC1kaXZlLWNvbW1pdHRlZS1kZXBhcnRtZW50LW9mLWVuZXJneS1kZXBhcnRtZW50LW9mLWVkdWNhdGlvbi1yb3RjLWRpc2N1c3Npb25z0gHjAWh0dHBzOi8vd2N5Yi5jb20vYW1wL25ld3MvbG9jYWwvdGVubmVzc2VlLXRhc2stZm9yY2UtY29uc2lkZXJzLXJlamVjdGluZy0xOC1iaWxsaW9uLWluLWZlZGVyYWwtZWR1Y2F0aW9uLWZ1bmRzLXNlbi1qb24tbHVuZGJlcmctYnJpc3RvbC10ZW5uZXNzZWUtZGVlcC1kaXZlLWNvbW1pdHRlZS1kZXBhcnRtZW50LW9mLWVuZXJneS1kZXBhcnRtZW50LW9mLWVkdWNhdGlvbi1yb3RjLWRpc2N1c3Npb25z?oc=5 (https://wcyb.com/news/local/tennessee-task-force-considers-rejecting-18-billion-in-federal-education-funds-sen-jon-lundberg-bristol-tennessee-deep-dive-committee-department-of-energy-department-of-education-rotc-discussions) at source WCYB.
+
+----------
+
+
+
+----------
+
+
+Title: Tennessee High sweeps Virginia High on the basketball court - WJHL-TV News Channel 11 
+ Original URL: https://news.google.com/rss/articles/CBMia2h0dHBzOi8vd3d3LndqaGwuY29tL3Nwb3J0cy9oaWdoLXNjaG9vbC1zcG9ydHMvdGVubmVzc2VlLWhpZ2gtc3dlZXBzLXZpcmdpbmlhLWhpZ2gtb24tdGhlLWJhc2tldGJhbGwtY291cnQv0gFvaHR0cHM6Ly93d3cud2pobC5jb20vc3BvcnRzL2hpZ2gtc2Nob29sLXNwb3J0cy90ZW5uZXNzZWUtaGlnaC1zd2VlcHMtdmlyZ2luaWEtaGlnaC1vbi10aGUtYmFza2V0YmFsbC1jb3VydC9hbXAv?oc=5
+Final URL: https://www.wjhl.com/sports/high-school-sports/tennessee-high-sweeps-virginia-high-on-the-basketball-court/
+
+-----
+Out:array(5) {
+  [0]=>
+  string(7) "Gallery"
+  [1]=>
+  string(5) "Video"
+  [2]=>
+  string(5) "Video"
+  [3]=>
+  string(5) "Video"
+  [4]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Tennessee High sweeps Virginia High on the basketball court - WJHL-TV News Channel 11 from link https://news.google.com/rss/articles/CBMia2h0dHBzOi8vd3d3LndqaGwuY29tL3Nwb3J0cy9oaWdoLXNjaG9vbC1zcG9ydHMvdGVubmVzc2VlLWhpZ2gtc3dlZXBzLXZpcmdpbmlhLWhpZ2gtb24tdGhlLWJhc2tldGJhbGwtY291cnQv0gFvaHR0cHM6Ly93d3cud2pobC5jb20vc3BvcnRzL2hpZ2gtc2Nob29sLXNwb3J0cy90ZW5uZXNzZWUtaGlnaC1zd2VlcHMtdmlyZ2luaWEtaGlnaC1vbi10aGUtYmFza2V0YmFsbC1jb3VydC9hbXAv?oc=5 (https://www.wjhl.com/sports/high-school-sports/tennessee-high-sweeps-virginia-high-on-the-basketball-court/) at source WJHL-TV News Channel 11.
+
+----------
+
+
+
+----------
+
+
+Title: Craigslist Tennessee Free Pets - mixis.it 
+ Original URL: https://news.google.com/rss/articles/CBMiNGh0dHBzOi8vbWl4aXMuaXQvY3JhaWdzbGlzdC10ZW5uZXNzZWUtZnJlZS1wZXRzLmh0bWzSAQA?oc=5
+Final URL: https://mixis.it/craigslist-tennessee-free-pets.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Craigslist Tennessee Free Pets - mixis.it from link https://news.google.com/rss/articles/CBMiNGh0dHBzOi8vbWl4aXMuaXQvY3JhaWdzbGlzdC10ZW5uZXNzZWUtZnJlZS1wZXRzLmh0bWzSAQA?oc=5 (https://mixis.it/craigslist-tennessee-free-pets.html) at source mixis.it.
+
+----------
+
+
+
+----------
+
+
+Title: Donella Jones Obituary - Weaver Funeral Home & Cremation Services - Bristol - 2023 - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiTGh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9uYW1lL2RvbmVsbGEtam9uZXMtb2JpdHVhcnk_aWQ9NTM3NzA5MDLSAQA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/name/donella-jones-obituary?id=53770902
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Donella Jones Obituary - Weaver Funeral Home & Cremation Services - Bristol - 2023 - Legacy.com from link https://news.google.com/rss/articles/CBMiTGh0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9uYW1lL2RvbmVsbGEtam9uZXMtb2JpdHVhcnk_aWQ9NTM3NzA5MDLSAQA?oc=5 (https://www.legacy.com/us/obituaries/name/donella-jones-obituary?id=53770902) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: 1 - Blue Ridge Outdoors Magazine 
+ Original URL: https://news.google.com/rss/articles/CBMiL2h0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9nby1vdXRzaWRlLzEv0gEvaHR0cHM6Ly93d3cuYmx1ZXJpZGdlb3V0ZG9vcnMuY29tL2dvLW91dHNpZGUvMS8?oc=5
+Final URL: https://www.blueridgeoutdoors.com/go-outside/1/
+
+-----
+Out:array(3) {
+  [0]=>
+  string(15) "Bill MacFarland"
+  [1]=>
+  string(9) "30 Aug 23"
+  [2]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title 1 - Blue Ridge Outdoors Magazine from link https://news.google.com/rss/articles/CBMiL2h0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9nby1vdXRzaWRlLzEv0gEvaHR0cHM6Ly93d3cuYmx1ZXJpZGdlb3V0ZG9vcnMuY29tL2dvLW91dHNpZGUvMS8?oc=5 (https://www.blueridgeoutdoors.com/go-outside/1/) at source Blue Ridge Outdoors Magazine.
+
+----------
+
+
+
+----------
+
+
+Title: State of Emergency Declared in Virginia as Wildfires Spread - Blue Ridge Outdoors Magazine 
+ Original URL: https://news.google.com/rss/articles/CBMiY2h0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9uZXdzL3N0YXRlLW9mLWVtZXJnZW5jeS1kZWNsYXJlZC1pbi12aXJnaW5pYS1hcy13aWxkZmlyZXMtc3ByZWFkL9IBY2h0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9uZXdzL3N0YXRlLW9mLWVtZXJnZW5jeS1kZWNsYXJlZC1pbi12aXJnaW5pYS1hcy13aWxkZmlyZXMtc3ByZWFkLw?oc=5
+Final URL: https://www.blueridgeoutdoors.com/news/state-of-emergency-declared-in-virginia-as-wildfires-spread/?amp
+
+-----
+Out:array(25) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(55) "A U.S. Forest Service type-1 helicopter dropping water."
+  [2]=>
+  string(393) "“A state of emergency allows the Commonwealth to mobilize additional resources and deploy staff and equipment to assist in response and recovery efforts,” government officials stated in a press release. “The Virginia National Guard, Virginia Department of Forestry, Virginia Department of Emergency Management, and other pertinent agencies are involved in the ongoing operation.”"
+  [3]=>
+  string(410) "“The fire breached a spot in the containment lines and is slowly expanding into Shenandoah National Park and The Rapidan Tract of the Rapidan Wildlife Management Area,” the VADOF posted in an update this week. “That breach aside, large portions of the fire have been stopped by containment lines…Once the fire is contained, firefighters will require two weeks or more to extinguish the fire completely."
+  [4]=>
+  string(297) "There are currently over 150 firefighters working on containing the Quaker Run Fire and preventing structural damage. Yesterday, VADOF reported that with the help of the U.S. Forest Service and the Virginia National Guard helicopters, firefighters were able to successfully hold containment lines."
+  [5]=>
+  string(286) "In Patrick County, the Tuggles Gap Fire has spread to 1050 acres. In a recent update from the county’s emergency management department, the fire is about 35 percent contained. Officials say that reduced wind has been a help and additional federal assistance will come later this week."
+  [6]=>
+  string(432) "“At this point, the fire is still primarily in Patrick County,” Floyd County Public Safety and County Administration wrote in a statement yesterday “They are continuing to alert residents if they feel their home or property is at risk. While most of the fire is moving towards the south further into Patrick County, we do anticipate the possibility of a jump to Floyd, or some backburning on the edge of Floyd near Patrick.”"
+  [7]=>
+  string(262) "Burn bans have been put into place in several Virginia cities and counties, with recent drought and dry conditions raising wildfire danger. As of now, no injuries or structural damage have been reported from either of the major fires. This is a developing story."
+  [8]=>
+  string(154) "Cover photo: A U.S. Forest Service type-1 helicopter dropping water on the Quake Run Wildfire in Madison County. Posted by Virginia Department of Foresty."
+  [9]=>
+  string(12) "Published by"
+  [10]=>
+  string(15) "Shannon McGowan"
+  [11]=>
+  string(11) "4 weeks ago"
+  [12]=>
+  string(9) "Advertise"
+  [13]=>
+  string(5) "About"
+  [14]=>
+  string(7) "Contact"
+  [15]=>
+  string(8) "Masthead"
+  [16]=>
+  string(11) "Circulation"
+  [17]=>
+  string(9) "Subscribe"
+  [18]=>
+  string(10) "Employment"
+  [19]=>
+  string(14) "Privacy Policy"
+  [20]=>
+  string(22) "Contributor Guidelines"
+  [21]=>
+  string(19) "All Rights Reserved"
+  [22]=>
+  string(1) "X"
+  [23]=>
+  string(118) "We are always working to improve this website for our users. To do this we use the anonymous data provided by cookies."
+  [24]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title State of Emergency Declared in Virginia as Wildfires Spread - Blue Ridge Outdoors Magazine from link https://news.google.com/rss/articles/CBMiY2h0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9uZXdzL3N0YXRlLW9mLWVtZXJnZW5jeS1kZWNsYXJlZC1pbi12aXJnaW5pYS1hcy13aWxkZmlyZXMtc3ByZWFkL9IBY2h0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9uZXdzL3N0YXRlLW9mLWVtZXJnZW5jeS1kZWNsYXJlZC1pbi12aXJnaW5pYS1hcy13aWxkZmlyZXMtc3ByZWFkLw?oc=5 (https://www.blueridgeoutdoors.com/news/state-of-emergency-declared-in-virginia-as-wildfires-spread/?amp) at source Blue Ridge Outdoors Magazine.
+
+----------
+
+
+
+----------
+
+
+Title: 4 Bedroom Home in Bristol - $2,200 - Bristol Herald Courier 
+ Original URL: https://news.google.com/rss/articles/CBMidGh0dHBzOi8vaGVyYWxkY291cmllci5jb20vb25saW5lLzQtYmVkcm9vbS1ob21lLWluLWJyaXN0b2wtLS0yLTIwMC9hcnRpY2xlXzI4Yzg5ODI4LWRlYzUtNTQ1MS04YjYwLWJjNjNlZTQ5OWQxOS5odG1s0gEA?oc=5
+Final URL: https://heraldcourier.com/online/4-bedroom-home-in-bristol---2-200/article_28c89828-dec5-5451-8b60-bc63ee499d19.html
+
+-----
+Out:array(25) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(34) "4 Bedroom Home in Bristol - $2,200"
+  [2]=>
+  string(8) "Facebook"
+  [3]=>
+  string(7) "Twitter"
+  [4]=>
+  string(8) "WhatsApp"
+  [5]=>
+  string(3) "SMS"
+  [6]=>
+  string(5) "Email"
+  [7]=>
+  string(5) "Print"
+  [8]=>
+  string(17) "Copy article link"
+  [9]=>
+  string(4) "Save"
+  [10]=>
+  string(0) ""
+  [11]=>
+  string(0) ""
+  [12]=>
+  string(810) "Charming 1907 home in the city of Bristol and within a short distance of all the amenities offered - shopping, medical facilities, State Street activities, country music museum, casino and many others. The first floor of the home has an enclosed large front room for many options, a spacious living room, laundry room, two bedrooms, two full baths, kitchen with shaker-style cabinets w/granite countertops and newer appliances (fridge, cook top, wall oven, dishwasher). The second floor has two additional bedrooms, a large bonus room and a half bath. There are hardwood floors in many rooms. The siding is vinyl and roof is shingle. Heating/cooling is provided by a heat pump. There have been some updates completed. The yard is level with an above ground pool, is partially fenced and has a storage building."
+  [13]=>
+  string(0) ""
+  [14]=>
+  string(0) ""
+  [15]=>
+  string(39) "Get local news delivered to your inbox!"
+  [16]=>
+  string(145) "If you're looking for privacy, wildlife and sunsets on the mountains this is the property for you. This like new mobile home sits on a permane…"
+  [17]=>
+  string(145) "Beautiful Brick, 2-story, Farmhouse style Home, in the heart of Abingdon, one of Virginia's oldest towns. Sits at the end of the road, perched…"
+  [18]=>
+  string(145) "This spacious 4 bedroom home is situated on just over two acres in Washington County, convenient to both Bristol TN/ VA and Abingdon! A welcom…"
+  [19]=>
+  string(145) "Situated on 3.6 acres of rolling hills with scenic mountain views, this luxurious home is less than 2 miles from Abingdon Vineyards and the Al…"
+  [20]=>
+  string(145) "Have you been looking for a Mini Farm close to town? A place where you had some Elbow Room? LOOK at THIS ~ 19+ acres with a recently remodeled…"
+  [21]=>
+  string(0) ""
+  [22]=>
+  string(0) ""
+  [23]=>
+  string(0) ""
+  [24]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title 4 Bedroom Home in Bristol - $2,200 - Bristol Herald Courier from link https://news.google.com/rss/articles/CBMidGh0dHBzOi8vaGVyYWxkY291cmllci5jb20vb25saW5lLzQtYmVkcm9vbS1ob21lLWluLWJyaXN0b2wtLS0yLTIwMC9hcnRpY2xlXzI4Yzg5ODI4LWRlYzUtNTQ1MS04YjYwLWJjNjNlZTQ5OWQxOS5odG1s0gEA?oc=5 (https://heraldcourier.com/online/4-bedroom-home-in-bristol---2-200/article_28c89828-dec5-5451-8b60-bc63ee499d19.html) at source Bristol Herald Courier.
+
+----------
+
+
+
+----------
+
+
+Title: Passenger Rail Planning Can Begin With New Funds - Memphis Flyer 
+ Original URL: https://news.google.com/rss/articles/CBMiTWh0dHBzOi8vd3d3Lm1lbXBoaXNmbHllci5jb20vcGFzc2VuZ2VyLXJhaWwtcGxhbm5pbmctY2FuLWJlZ2luLXdpdGgtbmV3LWZ1bmRz0gEA?oc=5
+Final URL: https://www.memphisflyer.com/passenger-rail-planning-can-begin-with-new-funds
+
+-----
+Out:array(44) {
+  [0]=>
+  string(8) "Calendar"
+  [1]=>
+  string(5) "About"
+  [2]=>
+  string(0) ""
+  [3]=>
+  string(26) "(Credit: Aris on Unsplash)"
+  [4]=>
+  string(23) "10:05 a.m. Dec. 7, 2023"
+  [5]=>
+  string(0) ""
+  [6]=>
+  string(0) ""
+  [7]=>
+  string(25) "Support the Memphis Flyer"
+  [8]=>
+  string(67) "The Memphis Flyer is Memphis’ alternative newsweekly, serving the"
+  [9]=>
+  string(75) "            metro Memphis area of nearly a million residents. The Flyer was"
+  [10]=>
+  string(74) "            started in 1989 by Contemporary Media, Inc., the locally owned"
+  [11]=>
+  string(74) "            publishers of Memphis magazine. For over 30 years, The Memphis"
+  [12]=>
+  string(77) "            Flyer has hit the streets every Wednesday morning with a blend of"
+  [13]=>
+  string(73) "            serious hard news and Memphis’ best entertainment coverage."
+  [14]=>
+  string(23) "10:05 a.m. Dec. 7, 2023"
+  [15]=>
+  string(75) "Senate and House Redistricting Rulings Challenged at TN Supreme Court Level"
+  [16]=>
+  string(22) "On the Fly: 12/8-12/14"
+  [17]=>
+  string(82) "Bill Would Make “Rockin’ Around the Christmas Tree” Official TN Holiday Song"
+  [18]=>
+  string(14) "Dream Scenario"
+  [19]=>
+  string(7) "FEATURE"
+  [20]=>
+  string(75) "Senate and House Redistricting Rulings Challenged at TN Supreme Court Level"
+  [21]=>
+  string(63) "Two lawsuits claim the new district lines are unconstitutional."
+  [22]=>
+  string(22) "On the Fly: 12/8-12/14"
+  [23]=>
+  string(82) "Bill Would Make “Rockin’ Around the Christmas Tree” Official TN Holiday Song"
+  [24]=>
+  string(14) "Dream Scenario"
+  [25]=>
+  string(75) "Senate and House Redistricting Rulings Challenged at TN Supreme Court Level"
+  [26]=>
+  string(63) "Two lawsuits claim the new district lines are unconstitutional."
+  [27]=>
+  string(22) "On the Fly: 12/8-12/14"
+  [28]=>
+  string(46) "Your weekly to-do list with the Memphis Flyer."
+  [29]=>
+  string(82) "Bill Would Make “Rockin’ Around the Christmas Tree” Official TN Holiday Song"
+  [30]=>
+  string(63) "“Brenda Lee is a music icon and a true Tennessee treasure.”"
+  [31]=>
+  string(14) "Dream Scenario"
+  [32]=>
+  string(55) "Nicolas Cage gets in your head, with hilarious results."
+  [33]=>
+  string(0) ""
+  [34]=>
+  string(0) ""
+  [35]=>
+  string(12) "Event Search"
+  [36]=>
+  string(14) "Music Listings"
+  [37]=>
+  string(19) "Full Event Listings"
+  [38]=>
+  string(14) "Music Listings"
+  [39]=>
+  string(12) "Art Listings"
+  [40]=>
+  string(5) "About"
+  [41]=>
+  string(4) "Shop"
+  [42]=>
+  string(26) "© Copyright Memphis Flyer"
+  [43]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Passenger Rail Planning Can Begin With New Funds - Memphis Flyer from link https://news.google.com/rss/articles/CBMiTWh0dHBzOi8vd3d3Lm1lbXBoaXNmbHllci5jb20vcGFzc2VuZ2VyLXJhaWwtcGxhbm5pbmctY2FuLWJlZ2luLXdpdGgtbmV3LWZ1bmRz0gEA?oc=5 (https://www.memphisflyer.com/passenger-rail-planning-can-begin-with-new-funds) at source Memphis Flyer.
+
+----------
+
+
+
+----------
+
+
+Title: Timoteo Escobar Obituary (2023) - Lake City, FL - Lake City Reporter - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiX2h0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9sYWtlY2l0eXJlcG9ydGVyL25hbWUvdGltb3Rlby1lc2NvYmFyLW9iaXR1YXJ5P2lkPTUzNzQ3OTEy0gEA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/lakecityreporter/name/timoteo-escobar-obituary?id=53747912
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Timoteo Escobar Obituary (2023) - Lake City, FL - Lake City Reporter - Legacy.com from link https://news.google.com/rss/articles/CBMiX2h0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9sYWtlY2l0eXJlcG9ydGVyL25hbWUvdGltb3Rlby1lc2NvYmFyLW9iaXR1YXJ5P2lkPTUzNzQ3OTEy0gEA?oc=5 (https://www.legacy.com/us/obituaries/lakecityreporter/name/timoteo-escobar-obituary?id=53747912) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: Getting to Know a New Camper - Blue Ridge Outdoors Magazine 
+ Original URL: https://news.google.com/rss/articles/CBMiRmh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9oaWtpbmcvZ2V0dGluZy10by1rbm93LWEtbmV3LWNhbXBlci_SAUZodHRwczovL3d3dy5ibHVlcmlkZ2VvdXRkb29ycy5jb20vaGlraW5nL2dldHRpbmctdG8ta25vdy1hLW5ldy1jYW1wZXIv?oc=5
+Final URL: https://www.blueridgeoutdoors.com/hiking/getting-to-know-a-new-camper/
+
+-----
+Out:array(3) {
+  [0]=>
+  string(15) "Shannon McGowan"
+  [1]=>
+  string(9) "05 Apr 23"
+  [2]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Getting to Know a New Camper - Blue Ridge Outdoors Magazine from link https://news.google.com/rss/articles/CBMiRmh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9oaWtpbmcvZ2V0dGluZy10by1rbm93LWEtbmV3LWNhbXBlci_SAUZodHRwczovL3d3dy5ibHVlcmlkZ2VvdXRkb29ycy5jb20vaGlraW5nL2dldHRpbmctdG8ta25vdy1hLW5ldy1jYW1wZXIv?oc=5 (https://www.blueridgeoutdoors.com/hiking/getting-to-know-a-new-camper/) at source Blue Ridge Outdoors Magazine.
+
+----------
+
+
+
+----------
+
+
+Title: Identity Crisis: Gravel Biking and Getting Older - Blue Ridge Outdoors Magazine 
+ Original URL: https://news.google.com/rss/articles/CBMiWWh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9iaWtpbmcvaWRlbnRpdHktY3Jpc2lzLWdyYXZlbC1iaWtpbmctYW5kLWdldHRpbmctb2xkZXIv0gFZaHR0cHM6Ly93d3cuYmx1ZXJpZGdlb3V0ZG9vcnMuY29tL2Jpa2luZy9pZGVudGl0eS1jcmlzaXMtZ3JhdmVsLWJpa2luZy1hbmQtZ2V0dGluZy1vbGRlci8?oc=5
+Final URL: https://www.blueridgeoutdoors.com/biking/identity-crisis-gravel-biking-and-getting-older/
+
+-----
+Out:array(3) {
+  [0]=>
+  string(12) "Chris Ritter"
+  [1]=>
+  string(9) "07 Nov 23"
+  [2]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Identity Crisis: Gravel Biking and Getting Older - Blue Ridge Outdoors Magazine from link https://news.google.com/rss/articles/CBMiWWh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9iaWtpbmcvaWRlbnRpdHktY3Jpc2lzLWdyYXZlbC1iaWtpbmctYW5kLWdldHRpbmctb2xkZXIv0gFZaHR0cHM6Ly93d3cuYmx1ZXJpZGdlb3V0ZG9vcnMuY29tL2Jpa2luZy9pZGVudGl0eS1jcmlzaXMtZ3JhdmVsLWJpa2luZy1hbmQtZ2V0dGluZy1vbGRlci8?oc=5 (https://www.blueridgeoutdoors.com/biking/identity-crisis-gravel-biking-and-getting-older/) at source Blue Ridge Outdoors Magazine.
+
+----------
+
+
+
+----------
+
+
+Title: The Southeast’s Disappearing Grasslands - Blue Ridge Outdoors Magazine 
+ Original URL: https://news.google.com/rss/articles/CBMiVWh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9lbnZpcm9ubWVudC90aGUtc291dGhlYXN0cy1kaXNhcHBlYXJpbmctZ3Jhc3NsYW5kcy_SAVVodHRwczovL3d3dy5ibHVlcmlkZ2VvdXRkb29ycy5jb20vZW52aXJvbm1lbnQvdGhlLXNvdXRoZWFzdHMtZGlzYXBwZWFyaW5nLWdyYXNzbGFuZHMv?oc=5
+Final URL: https://www.blueridgeoutdoors.com/environment/the-southeasts-disappearing-grasslands/
+
+-----
+Out:array(3) {
+  [0]=>
+  string(15) "Shannon McGowan"
+  [1]=>
+  string(9) "03 Nov 23"
+  [2]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title The Southeast’s Disappearing Grasslands - Blue Ridge Outdoors Magazine from link https://news.google.com/rss/articles/CBMiVWh0dHBzOi8vd3d3LmJsdWVyaWRnZW91dGRvb3JzLmNvbS9lbnZpcm9ubWVudC90aGUtc291dGhlYXN0cy1kaXNhcHBlYXJpbmctZ3Jhc3NsYW5kcy_SAVVodHRwczovL3d3dy5ibHVlcmlkZ2VvdXRkb29ycy5jb20vZW52aXJvbm1lbnQvdGhlLXNvdXRoZWFzdHMtZGlzYXBwZWFyaW5nLWdyYXNzbGFuZHMv?oc=5 (https://www.blueridgeoutdoors.com/environment/the-southeasts-disappearing-grasslands/) at source Blue Ridge Outdoors Magazine.
+
+----------
+
+
+
+----------
+
+
+Title: Central Funeral Home Manchester Tn Obituaries - ysif.tsv-sub.de 
+ Original URL: https://news.google.com/rss/articles/CBMiSmh0dHBzOi8veXNpZi50c3Ytc3ViLmRlL2NlbnRyYWwtZnVuZXJhbC1ob21lLW1hbmNoZXN0ZXItdG4tb2JpdHVhcmllcy5odG1s0gEA?oc=5
+Final URL: https://ysif.tsv-sub.de/central-funeral-home-manchester-tn-obituaries.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Central Funeral Home Manchester Tn Obituaries - ysif.tsv-sub.de from link https://news.google.com/rss/articles/CBMiSmh0dHBzOi8veXNpZi50c3Ytc3ViLmRlL2NlbnRyYWwtZnVuZXJhbC1ob21lLW1hbmNoZXN0ZXItdG4tb2JpdHVhcmllcy5odG1s0gEA?oc=5 (https://ysif.tsv-sub.de/central-funeral-home-manchester-tn-obituaries.html) at source ysif.tsv-sub.de.
+
+----------
+
+
+
+----------
+
+
+Title: Antique Stores In Morristown Tn - uezj.schreibbuero-schaebitz.de 
+ Original URL: https://news.google.com/rss/articles/CBMiS2h0dHBzOi8vdWV6ai5zY2hyZWliYnVlcm8tc2NoYWViaXR6LmRlL2FudGlxdWUtc3RvcmVzLWluLW1vcnJpc3Rvd24tdG4uaHRtbNIBAA?oc=5
+Final URL: https://uezj.schreibbuero-schaebitz.de/antique-stores-in-morristown-tn.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Antique Stores In Morristown Tn - uezj.schreibbuero-schaebitz.de from link https://news.google.com/rss/articles/CBMiS2h0dHBzOi8vdWV6ai5zY2hyZWliYnVlcm8tc2NoYWViaXR6LmRlL2FudGlxdWUtc3RvcmVzLWluLW1vcnJpc3Rvd24tdG4uaHRtbNIBAA?oc=5 (https://uezj.schreibbuero-schaebitz.de/antique-stores-in-morristown-tn.html) at source uezj.schreibbuero-schaebitz.de.
+
+----------
+
+
+
+----------
+
+
+Title: How Far Is Asheville Nc From Tennessee Border - tsv-sub.de 
+ Original URL: https://news.google.com/rss/articles/CBMiSWh0dHBzOi8vdHN2LXN1Yi5kZS9ibWgvaG93LWZhci1pcy1hc2hldmlsbGUtbmMtZnJvbS10ZW5uZXNzZWUtYm9yZGVyLmh0bWzSAQA?oc=5
+Final URL: https://tsv-sub.de/bmh/how-far-is-asheville-nc-from-tennessee-border.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title How Far Is Asheville Nc From Tennessee Border - tsv-sub.de from link https://news.google.com/rss/articles/CBMiSWh0dHBzOi8vdHN2LXN1Yi5kZS9ibWgvaG93LWZhci1pcy1hc2hldmlsbGUtbmMtZnJvbS10ZW5uZXNzZWUtYm9yZGVyLmh0bWzSAQA?oc=5 (https://tsv-sub.de/bmh/how-far-is-asheville-nc-from-tennessee-border.html) at source tsv-sub.de.
+
+----------
+
+
+
+----------
+
+
+Title: Richard Petty & Marcus Smith Endorse Major Revamp at Sonoma Road Course - EssentiallySports 
+ Original URL: https://news.google.com/rss/articles/CBMidGh0dHBzOi8vd3d3LmVzc2VudGlhbGx5c3BvcnRzLmNvbS9uYXNjYXItbmV3cy1yaWNoYXJkLXBldHR5LW1hcmN1cy1zbWl0aC1lbmRvcnNlLW1ham9yLXJldmFtcC1hdC1zb25vbWEtcm9hZC1jb3Vyc2Uv0gEA?oc=5
+Final URL: https://www.essentiallysports.com/nascar-news-richard-petty-marcus-smith-endorse-major-revamp-at-sonoma-road-course/
+
+-----
+Out:array(104) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(0) ""
+  [2]=>
+  string(18) "Share this article"
+  [3]=>
+  string(8) "WhatsApp"
+  [4]=>
+  string(7) "Twitter"
+  [5]=>
+  string(6) "Reddit"
+  [6]=>
+  string(8) "Facebook"
+  [7]=>
+  string(33) "Published 12/07/2023, 6:31 AM EST"
+  [8]=>
+  string(9) "Follow Us"
+  [9]=>
+  string(0) ""
+  [10]=>
+  string(9) "via Getty"
+  [11]=>
+  string(79) "BRISTOL, TN – AUGUST 17: Team owner, Richard Petty, stands on pit road during"
+  [12]=>
+  string(79) "practice for the Monster Energy NASCAR Cup Series Bass Pro Shops NRA Night Race"
+  [13]=>
+  string(77) "at Bristol Motor Speedway on August 17, 2018 in Bristol, Tennessee. (Photo by"
+  [14]=>
+  string(26) "Sean Gardner/Getty Images)"
+  [15]=>
+  string(32) "America’s Favorite Video Today"
+  [16]=>
+  string(319) "Joined by Speedway Motorsports Inc. President Marcus Smith and track executive vice-president Brian Flynn, Petty said that the project would add more traction to the races and, in turn, improve the quality of racing. He also highlighted that more drivers can go deeper into Sonoma’s tricky corners with a new surface."
+  [17]=>
+  string(13) "ADVERTISEMENT"
+  [18]=>
+  string(31) "Article continues below this ad"
+  [19]=>
+  string(384) "Sonoma Raceway last had a track repavement 23 years back. For the upcoming repavement, the contract has been handed to Bay Cities Paving & Grading, which intends to renovate the two road course layouts and the infield drag strip. An official announcement from the track’s executives on Tuesday revealed that the track repave will happen before the Toyota/Save Mart 350 in June 2024."
+  [20]=>
+  string(282) "SMI President Marcus Smith is very attentive to the development of the racetrack and felt that it was high time a repavement took place. After driving on the track personally and researching the deficiencies that needed to be addressed, he decided to add a new surface to the track."
+  [21]=>
+  string(0) ""
+  [22]=>
+  string(0) ""
+  [23]=>
+  string(0) ""
+  [24]=>
+  string(0) ""
+  [25]=>
+  string(0) ""
+  [26]=>
+  string(0) ""
+  [27]=>
+  string(0) ""
+  [28]=>
+  string(9) "Follow Us"
+  [29]=>
+  string(0) ""
+  [30]=>
+  string(27) "View this post on Instagram"
+  [31]=>
+  string(0) ""
+  [32]=>
+  string(203) "Smith continued to elaborate on the details of the project and the aspects of the facility that he was aiming to improve within the weekend NASCAR arrives there. Explaining the target areas, he revealed,"
+  [33]=>
+  string(13) "ADVERTISEMENT"
+  [34]=>
+  string(31) "Article continues below this ad"
+  [35]=>
+  string(263) "Shedding light on what the new surface will add to a race and how it affects a driver’s approach to the race, Petty expressed that drivers can get closer to each other on the track to pass their opponents and use brakes more often due to the increased traction."
+  [36]=>
+  string(13) "ADVERTISEMENT"
+  [37]=>
+  string(31) "Article continues below this ad"
+  [38]=>
+  string(21) "The Fan's Perspective"
+  [39]=>
+  string(1) "1"
+  [40]=>
+  string(1) "2"
+  [41]=>
+  string(1) "3"
+  [42]=>
+  string(1) "4"
+  [43]=>
+  string(1) "5"
+  [44]=>
+  string(12) "Least Likely"
+  [45]=>
+  string(11) "Most Likely"
+  [46]=>
+  string(6) "Submit"
+  [47]=>
+  string(13) "ADVERTISEMENT"
+  [48]=>
+  string(11) "Written by:"
+  [49]=>
+  string(0) ""
+  [50]=>
+  string(15) "Ansuman Abhisek"
+  [51]=>
+  string(8) "Articles"
+  [52]=>
+  string(18) "One take at a time"
+  [53]=>
+  string(74) "I instantly fell in love with the sport as I witnessed the cars' breakneck"
+  [54]=>
+  string(69) "speeds and the robust nature of the sport and its drivers. As I had a"
+  [55]=>
+  string(80) "deep-rooted interest in automobiles, the sport naturally piqued my interest in a"
+  [56]=>
+  string(79) "jiffy. Kyle Busch and his cutthroat style of racing played an important role in"
+  [57]=>
+  string(77) "getting me hooked to stock car racing as I hopped on streams to watch him win"
+  [58]=>
+  string(6) "races."
+  [59]=>
+  string(1) ">"
+  [60]=>
+  string(10) "Edited by:"
+  [61]=>
+  string(0) ""
+  [62]=>
+  string(14) "Ranvijay Singh"
+  [63]=>
+  string(13) "ADVERTISEMENT"
+  [64]=>
+  string(13) "ADVERTISEMENT"
+  [65]=>
+  string(3) "All"
+  [66]=>
+  string(6) "Boxing"
+  [67]=>
+  string(7) "ESports"
+  [68]=>
+  string(11) "Formula One"
+  [69]=>
+  string(4) "Golf"
+  [70]=>
+  string(6) "NASCAR"
+  [71]=>
+  string(3) "NBA"
+  [72]=>
+  string(3) "NFL"
+  [73]=>
+  string(16) "ONE Championship"
+  [74]=>
+  string(6) "Tennis"
+  [75]=>
+  string(3) "UFC"
+  [76]=>
+  string(3) "WWE"
+  [77]=>
+  string(12) "Bodybuilding"
+  [78]=>
+  string(18) "ViralSportsMoments"
+  [79]=>
+  string(10) "Exclusives"
+  [80]=>
+  string(7) "Stories"
+  [81]=>
+  string(7) "Twitter"
+  [82]=>
+  string(7) "Youtube"
+  [83]=>
+  string(8) "Facebook"
+  [84]=>
+  string(5) "Email"
+  [85]=>
+  string(8) "LinkedIn"
+  [86]=>
+  string(9) "Wikipedia"
+  [87]=>
+  string(13) "Know about us"
+  [88]=>
+  string(7) "Authors"
+  [89]=>
+  string(14) "Editorial Team"
+  [90]=>
+  string(23) "Behind The Scenes at ES"
+  [91]=>
+  string(10) "Contact Us"
+  [92]=>
+  string(5) "FAQ's"
+  [93]=>
+  string(13) "Watch UFC 291"
+  [94]=>
+  string(14) "Privacy Policy"
+  [95]=>
+  string(13) "Ethics Policy"
+  [96]=>
+  string(20) "Fact-Checking Policy"
+  [97]=>
+  string(18) "Corrections Policy"
+  [98]=>
+  string(14) "Cookies Policy"
+  [99]=>
+  string(15) "GDPR Compliance"
+  [100]=>
+  string(12) "Terms of Use"
+  [101]=>
+  string(20) "Editorial Guidelines"
+  [102]=>
+  string(33) "Ownership and funding Information"
+  [103]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Richard Petty & Marcus Smith Endorse Major Revamp at Sonoma Road Course - EssentiallySports from link https://news.google.com/rss/articles/CBMidGh0dHBzOi8vd3d3LmVzc2VudGlhbGx5c3BvcnRzLmNvbS9uYXNjYXItbmV3cy1yaWNoYXJkLXBldHR5LW1hcmN1cy1zbWl0aC1lbmRvcnNlLW1ham9yLXJldmFtcC1hdC1zb25vbWEtcm9hZC1jb3Vyc2Uv0gEA?oc=5 (https://www.essentiallysports.com/nascar-news-richard-petty-marcus-smith-endorse-major-revamp-at-sonoma-road-course/) at source EssentiallySports.
+
+----------
+
+
+
+----------
+
+
+Title: Hobby Lobby Locations In Tennessee - Life Flask Vendor Recipe 
+ Original URL: https://news.google.com/rss/articles/CBMiRWh0dHBzOi8vbGVnZW5keWRvc2x1YnUucGwvbWZuL2hvYmJ5LWxvYmJ5LWxvY2F0aW9ucy1pbi10ZW5uZXNzZWUuaHRtbNIBAA?oc=5
+Final URL: https://legendydoslubu.pl/mfn/hobby-lobby-locations-in-tennessee.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Hobby Lobby Locations In Tennessee - Life Flask Vendor Recipe from link https://news.google.com/rss/articles/CBMiRWh0dHBzOi8vbGVnZW5keWRvc2x1YnUucGwvbWZuL2hvYmJ5LWxvYmJ5LWxvY2F0aW9ucy1pbi10ZW5uZXNzZWUuaHRtbNIBAA?oc=5 (https://legendydoslubu.pl/mfn/hobby-lobby-locations-in-tennessee.html) at source Life Flask Vendor Recipe.
+
+----------
+
+
+
+----------
+
+
+Title: Petsense Elizabethton Grooming - Petsense Elizabethton Grooming 
+ Original URL: https://news.google.com/rss/articles/CBMiOGh0dHBzOi8vcGV0c2Vuc2UtZWxpemFiZXRodG9uLWdyb29taW5nLm11c2FiZW5lc3NlcmUuaXQv0gEA?oc=5
+Final URL: https://petsense-elizabethton-grooming.musabenessere.it/
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Petsense Elizabethton Grooming - Petsense Elizabethton Grooming from link https://news.google.com/rss/articles/CBMiOGh0dHBzOi8vcGV0c2Vuc2UtZWxpemFiZXRodG9uLWdyb29taW5nLm11c2FiZW5lc3NlcmUuaXQv0gEA?oc=5 (https://petsense-elizabethton-grooming.musabenessere.it/) at source Petsense Elizabethton Grooming.
+
+----------
+
+
+
+----------
+
+
+Title: Deloitte Lead Learning And Development Specialist - textartisan.de 
+ Original URL: https://news.google.com/rss/articles/CBMiTWh0dHBzOi8vdGV4dGFydGlzYW4uZGUvZGVsb2l0dGUtbGVhZC1sZWFybmluZy1hbmQtZGV2ZWxvcG1lbnQtc3BlY2lhbGlzdC5odG1s0gEA?oc=5
+Final URL: https://textartisan.de/deloitte-lead-learning-and-development-specialist.html
+
+-----
+Out:array(1) {
+  [0]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Deloitte Lead Learning And Development Specialist - textartisan.de from link https://news.google.com/rss/articles/CBMiTWh0dHBzOi8vdGV4dGFydGlzYW4uZGUvZGVsb2l0dGUtbGVhZC1sZWFybmluZy1hbmQtZGV2ZWxvcG1lbnQtc3BlY2lhbGlzdC5odG1s0gEA?oc=5 (https://textartisan.de/deloitte-lead-learning-and-development-specialist.html) at source textartisan.de.
+
+----------
+
+
+
+----------
+
+
+Title: Charles Snapp Obituary (2023) - Johnson City, TN - Johnson City Press - Legacy.com 
+ Original URL: https://news.google.com/rss/articles/CBMiX2h0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9qb2huc29uY2l0eXByZXNzL25hbWUvY2hhcmxlcy1zbmFwcC1vYml0dWFyeT9waWQ9MjA1ODQzNjE10gEA?oc=5
+Final URL: https://www.legacy.com/us/obituaries/johnsoncitypress/name/charles-snapp-obituary?pid=205843615
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Charles Snapp Obituary (2023) - Johnson City, TN - Johnson City Press - Legacy.com from link https://news.google.com/rss/articles/CBMiX2h0dHBzOi8vd3d3LmxlZ2FjeS5jb20vdXMvb2JpdHVhcmllcy9qb2huc29uY2l0eXByZXNzL25hbWUvY2hhcmxlcy1zbmFwcC1vYml0dWFyeT9waWQ9MjA1ODQzNjE10gEA?oc=5 (https://www.legacy.com/us/obituaries/johnsoncitypress/name/charles-snapp-obituary?pid=205843615) at source Legacy.com.
+
+----------
+
+
+
+----------
+
+
+Title: Friendship Automotive acquires & opens Chrysler Jeep Dodge Ram of Johnson City - WJHL-TV News Channel 11 
+ Original URL: https://news.google.com/rss/articles/CBMibWh0dHBzOi8vd3d3LndqaGwuY29tL25ld3MvbG9jYWwvZnJpZW5kc2hpcC1hdXRvbW90aXZlLWFjcXVpcmVzLW9wZW5zLWNocnlzbGVyLWplZXAtZG9kZ2UtcmFtLW9mLWpvaG5zb24tY2l0eS_SAXFodHRwczovL3d3dy53amhsLmNvbS9uZXdzL2xvY2FsL2ZyaWVuZHNoaXAtYXV0b21vdGl2ZS1hY3F1aXJlcy1vcGVucy1jaHJ5c2xlci1qZWVwLWRvZGdlLXJhbS1vZi1qb2huc29uLWNpdHkvYW1wLw?oc=5
+Final URL: https://www.wjhl.com/news/local/friendship-automotive-acquires-opens-chrysler-jeep-dodge-ram-of-johnson-city/
+
+-----
+Out:array(5) {
+  [0]=>
+  string(7) "Gallery"
+  [1]=>
+  string(5) "Video"
+  [2]=>
+  string(5) "Video"
+  [3]=>
+  string(5) "Video"
+  [4]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Friendship Automotive acquires & opens Chrysler Jeep Dodge Ram of Johnson City - WJHL-TV News Channel 11 from link https://news.google.com/rss/articles/CBMibWh0dHBzOi8vd3d3LndqaGwuY29tL25ld3MvbG9jYWwvZnJpZW5kc2hpcC1hdXRvbW90aXZlLWFjcXVpcmVzLW9wZW5zLWNocnlzbGVyLWplZXAtZG9kZ2UtcmFtLW9mLWpvaG5zb24tY2l0eS_SAXFodHRwczovL3d3dy53amhsLmNvbS9uZXdzL2xvY2FsL2ZyaWVuZHNoaXAtYXV0b21vdGl2ZS1hY3F1aXJlcy1vcGVucy1jaHJ5c2xlci1qZWVwLWRvZGdlLXJhbS1vZi1qb2huc29uLWNpdHkvYW1wLw?oc=5 (https://www.wjhl.com/news/local/friendship-automotive-acquires-opens-chrysler-jeep-dodge-ram-of-johnson-city/) at source WJHL-TV News Channel 11.
+
+----------
+
+
+
+----------
+
+
+Title: Jack Wayne Swift | Obituaries | johnsoncitypress.com - Johnson City Press 
+ Original URL: https://news.google.com/rss/articles/CBMibGh0dHBzOi8vd3d3LmpvaG5zb25jaXR5cHJlc3MuY29tL29iaXR1YXJ5L2phY2std2F5bmUtc3dpZnQvYXJ0aWNsZV9mNjEwNTFhNi05NTBkLTExZWUtYTJlZC1lNzNlYzZjMDViYjEuaHRtbNIBAA?oc=5
+Final URL: https://www.johnsoncitypress.com/obituary/jack-wayne-swift/article_f61051a6-950d-11ee-a2ed-e73ec6c05bb1.html
+
+-----
+Out:array(36) {
+  [0]=>
+  string(0) ""
+  [1]=>
+  string(16) "Jack Wayne Swift"
+  [2]=>
+  string(8) "Facebook"
+  [3]=>
+  string(7) "Twitter"
+  [4]=>
+  string(8) "WhatsApp"
+  [5]=>
+  string(8) "LinkedIn"
+  [6]=>
+  string(3) "SMS"
+  [7]=>
+  string(5) "Email"
+  [8]=>
+  string(8) "Facebook"
+  [9]=>
+  string(7) "Twitter"
+  [10]=>
+  string(8) "WhatsApp"
+  [11]=>
+  string(8) "LinkedIn"
+  [12]=>
+  string(3) "SMS"
+  [13]=>
+  string(5) "Email"
+  [14]=>
+  string(5) "Print"
+  [15]=>
+  string(17) "Copy article link"
+  [16]=>
+  string(4) "Save"
+  [17]=>
+  string(400) "MOUNTAIN CITY - Jack Wayne Swift, age 85, of Mountain City, TN passed away on Sunday morning, December 3, 2023 in Texas. He was born March 22, 1938 in Johnson County TN to the late Isaac Allen Swift and Carrie Emeline Harper Swift. In addition to his parents Jack was preceded in death by his wife of 48 years Mary J. Ward Swift, brother, Charles Ray Swift, brother-in-law, Theodore “Ted” Shores."
+  [18]=>
+  string(890) "Jack was a graduate of Johnson County High School class of 1956 then attended King College. He was a United States Army Veteran. Jack was former sports editor and current columnist for The Tomahawk newspaper, working for 30 years in newspaper, writing “This & That” column for the Tomahawk since 2003. He served with the Johnson County Historical Society and was president from 1992-1994. He helped to publish Volumes I, II, and III of the Johnson County History Books and was active in all aspects of the Society. He also helped publish the Pictorial History of Johnson County. Jack was the Historian for Johnson County for 18 years. He was a member of American Legion Post 61, past adjutant and vice commander. Jack also was with the Country Music Band - The Country Cousins. Jack was a member of First Christian Church, former Sunday School Superintendent and Deacon on Church Board."
+  [19]=>
+  string(0) ""
+  [20]=>
+  string(0) ""
+  [21]=>
+  string(0) ""
+  [22]=>
+  string(0) ""
+  [23]=>
+  string(0) ""
+  [24]=>
+  string(8) "Facebook"
+  [25]=>
+  string(7) "Twitter"
+  [26]=>
+  string(8) "WhatsApp"
+  [27]=>
+  string(8) "LinkedIn"
+  [28]=>
+  string(3) "SMS"
+  [29]=>
+  string(5) "Email"
+  [30]=>
+  string(5) "Print"
+  [31]=>
+  string(17) "Copy article link"
+  [32]=>
+  string(4) "Save"
+  [33]=>
+  string(0) ""
+  [34]=>
+  string(6) "ON AIR"
+  [35]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title Jack Wayne Swift | Obituaries | johnsoncitypress.com - Johnson City Press from link https://news.google.com/rss/articles/CBMibGh0dHBzOi8vd3d3LmpvaG5zb25jaXR5cHJlc3MuY29tL29iaXR1YXJ5L2phY2std2F5bmUtc3dpZnQvYXJ0aWNsZV9mNjEwNTFhNi05NTBkLTExZWUtYTJlZC1lNzNlYzZjMDViYjEuaHRtbNIBAA?oc=5 (https://www.johnsoncitypress.com/obituary/jack-wayne-swift/article_f61051a6-950d-11ee-a2ed-e73ec6c05bb1.html) at source Johnson City Press.
+
+----------
+
+
+
+----------
+
+
+Title: 6 Southern Cities That Are Poised for Stable Growth of Home Values - GOBankingRates 
+ Original URL: https://news.google.com/rss/articles/CBMibWh0dHBzOi8vd3d3LmdvYmFua2luZ3JhdGVzLmNvbS9pbnZlc3RpbmcvcmVhbC1lc3RhdGUvc291dGhlcm4tY2l0aWVzLXBvaXNlZC1mb3Itc3RhYmxlLWdyb3d0aC1vZi1ob21lLXZhbHVlcy_SAQA?oc=5
+Final URL: https://www.gobankingrates.com/investing/real-estate/southern-cities-poised-for-stable-growth-of-home-values/
+
+-----
+Out:array(24) {
+  [0]=>
+  string(10) "5 min Read"
+  [1]=>
+  string(16) "Jordan Rosenfeld"
+  [2]=>
+  string(217) "The town of Hickory sits at the foot of the Blue Ridge Mountains and along the Catawba River. It’s also situated neatly between big cities Charlotte and Asheville, offering small town vibes with access to city life."
+  [3]=>
+  string(263) "Predictions in Hickory are looking good for home values to increase over the next year. With a 2.20% forecasted home value increase, homeowners here will be in a good position to sell — or simply earn equity. The average home value currently is around $277,464."
+  [4]=>
+  string(22) "Investing for Everyone"
+  [5]=>
+  string(280) "The town of Athens is another small town with access to the big city of Atlanta, just 60 miles away. Athens is described as a “cultural hub of creative energy” according to its visitors’ guide, a place that is as appealing to artists and innovators as it is to other people."
+  [6]=>
+  string(139) "With a YoY forecasted home value change of 2.50%, this city is poised for stable home growth. The average home price right now is $306,127."
+  [7]=>
+  string(286) "Kingsport is a town in northeastern Tennessee, situated along the Holston River and near the Virginia border. It’s just about 90 miles’ drive northeast of Knoxville. Amenities and attractions abound in this southern city, with plenty of outdoor activities, culture, dining and more."
+  [8]=>
+  string(127) "Home values are forecasted to rise pretty steadily, with a YoY change of 2.30%. The average home price here is around $230,055."
+  [9]=>
+  string(357) "McAllen is known for being one of the fastest growing cities in the U.S., according to its visitors’ bureau, with a population of 780,000 and growing. Once a small farming community, it’s now a destination for tourists and residents alike, with arts, entertainment, sporting and outdoor activities. It also attracts tourists with its excellent shopping."
+  [10]=>
+  string(120) "Home values are also predicted to be on the rise over the next year. Currently, average home values are around $216,705."
+  [11]=>
+  string(236) "Johnson City is an outdoors lovers’ paradise, situated near Roan Mountain, the Nolichucky River and even the Appalachian trail. Like many southern towns, it’s steeped in history but has adapted to the modern day with many amenities."
+  [12]=>
+  string(114) "Its YoY forecasted home value change is on a steady path to 2.60%. The average home value here is around $265,791."
+  [13]=>
+  string(22) "Investing for Everyone"
+  [14]=>
+  string(215) "Knoxville is among the most coveted cities in Tennessee, rich in history, culture and the arts. People flock to the city, which is surrounded by seven lakes and situated at the crossroads of three major interstates."
+  [15]=>
+  string(180) "Knoxville is a great place to buy or hold a house, given that the YoY home value change is forecasted at 3.60%, the highest on this list. The average home value is around $339,691."
+  [16]=>
+  string(19) "Share This Article:"
+  [17]=>
+  string(89) "Housing Market: Millions More Seniors Won't Be Able To Afford a Home in the Next 10 Years"
+  [18]=>
+  string(68) "I'm a Real Estate Agent: Here's Where I'd Retire If I Had $1 Million"
+  [19]=>
+  string(88) "20 Affordable Suburbs That Are Growing Fast -- Buy Now Before Homes Become Too Expensive"
+  [20]=>
+  string(33) "10 Best Cities for Young Families"
+  [21]=>
+  string(68) "Millennials Are Moving To 4 Surprising States for Affordable Housing"
+  [22]=>
+  string(0) ""
+  [23]=>
+  string(0) ""
+}
+
+Ret:int(0)
+
+Adding title 6 Southern Cities That Are Poised for Stable Growth of Home Values - GOBankingRates from link https://news.google.com/rss/articles/CBMibWh0dHBzOi8vd3d3LmdvYmFua2luZ3JhdGVzLmNvbS9pbnZlc3RpbmcvcmVhbC1lc3RhdGUvc291dGhlcm4tY2l0aWVzLXBvaXNlZC1mb3Itc3RhYmxlLWdyb3d0aC1vZi1ob21lLXZhbHVlcy_SAQA?oc=5 (https://www.gobankingrates.com/investing/real-estate/southern-cities-poised-for-stable-growth-of-home-values/) at source GOBankingRates.
+
+----------
+
+
+
+----------
+
+
+Title: Windy City Smokeout 2024: Headliners, Full Lineup Revealed - On Tap Sports Net 
+ Original URL: https://news.google.com/rss/articles/CBMiYmh0dHBzOi8vb250YXBzcG9ydHNuZXQuY29tL211c2ljL3dpbmR5LWNpdHktc21va2VvdXQtbGluZXVwLTIwMjQtaGVhZGxpbmVycy1vcGVuZXJzLWRhdGVzLXNjaGVkdWxl0gEA?oc=5
+Final URL: https://ontapsportsnet.com/music/windy-city-smokeout-lineup-2024-headliners-openers-dates-schedule
+
+-----
+Out:array(1) {
+  [0]=>
+  string(6) "failed"
+}
+
+Ret:int(0)
+
+Adding title Windy City Smokeout 2024: Headliners, Full Lineup Revealed - On Tap Sports Net from link https://news.google.com/rss/articles/CBMiYmh0dHBzOi8vb250YXBzcG9ydHNuZXQuY29tL211c2ljL3dpbmR5LWNpdHktc21va2VvdXQtbGluZXVwLTIwMjQtaGVhZGxpbmVycy1vcGVuZXJzLWRhdGVzLXNjaGVkdWxl0gEA?oc=5 (https://ontapsportsnet.com/music/windy-city-smokeout-lineup-2024-headliners-openers-dates-schedule) at source On Tap Sports Net.
+
+----------
+
+
+
+----------
+
+
+Title: Harlan Monarchs win Tennessee tournament - Harlan Enterprise - Harlan Enterprise 
+ Original URL: https://news.google.com/rss/articles/CBMiVWh0dHBzOi8vd3d3LmhhcmxhbmVudGVycHJpc2UubmV0LzIwMjMvMTIvMDYvaGFybGFuLW1vbmFyY2hzLXdpbi10ZW5uZXNzZWUtdG91cm5hbWVudC_SAQA?oc=5
+Final URL: https://www.harlanenterprise.net/2023/12/06/harlan-monarchs-win-tennessee-tournament/
